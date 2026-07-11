@@ -111,6 +111,30 @@ def text_density(chunk: str) -> str:
     return "low"
 
 
+def sanitize_metadata_value(value):
+    if value is None:
+        return ""
+
+    if isinstance(value, (str, int, float, bool)):
+        return value
+
+    return str(value)
+
+
+def sanitize_metadatas(metadatas: List[dict]) -> List[dict]:
+    cleaned = []
+
+    for metadata in metadatas:
+        cleaned.append(
+            {
+                key: sanitize_metadata_value(value)
+                for key, value in metadata.items()
+            }
+        )
+
+    return cleaned
+
+
 def ingest_pdf_file(tmp_path: str, filename: str):
     pages = extract_pdf_pages_with_tables(tmp_path)
 
@@ -229,6 +253,7 @@ async def ingest_document(file: UploadFile = File(...)):
                 detail="No extractable text or tables found in this document.",
             )
 
+        metadatas = sanitize_metadatas(metadatas)
         embeds = embeddings_model.embed_documents(texts)
 
         collection.add(
