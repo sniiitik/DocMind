@@ -1,0 +1,12 @@
+{
+  "original_model": "llama-3.3-70b-versatile",
+  "observed_error": {
+    "status": 404,
+    "code": "model_not_found",
+    "message": "The model `llama-3.3-70b-versatile` does not exist or you do not have access to it."
+  },
+  "verified_replacement": "openai/gpt-oss-120b",
+  "replacement_probe_response": "OK",
+  "embedding_revision_observed_in_run_log": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "embedding_device_observed_in_run_log": "mps"
+}

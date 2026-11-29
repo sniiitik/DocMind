@@ -2,16 +2,18 @@
 import math
 import os
 import re
-from typing import Any, Dict, Optional
+from functools import lru_cache
+from typing import Any, Dict, Optional, Literal
 
 import chromadb
 from dotenv import load_dotenv
-from fastapi import APIRouter
+from fastapi import APIRouter, HTTPException
 from groq import Groq
 from langchain_huggingface import HuggingFaceEmbeddings
 from pydantic import BaseModel, Field
 
 from hybrid_search import bm25_search, reciprocal_rank_fusion
+from document_routing import catalog_from_metadatas, route_documents
 
 
 load_dotenv()
@@ -30,6 +32,11 @@ KEYWORD_CANDIDATES = 30
 FINAL_CONTEXT_CHUNKS = 5
 RERANK_CANDIDATES = 12
 MEMORY_TURNS = 4
+CROSS_ENCODER_MODEL = 'cross-encoder/ms-marco-MiniLM-L6-v2'
+CROSS_ENCODER_REVISION = '233902d25c440f23af6f7d6e94d2946bac0bee0a'
+NEW_VECTOR_CANDIDATES = 80
+NEW_KEYWORD_CANDIDATES = 80
+NEW_RERANK_CANDIDATES = 80
 
 MODE_PROMPTS = {
     "qa": "Answer the question directly and concisely using the evidence.",
@@ -45,6 +52,7 @@ MODE_PROMPTS = {
 class QueryRequest(BaseModel):
     question: str
     top_k: int = FINAL_CONTEXT_CHUNKS
+    retrieval_pipeline: Literal['vector', 'legacy_hybrid', 'routed_hybrid'] = 'routed_hybrid'
 
     document_name: Optional[str] = None
     document_names: list[str] = Field(default_factory=list)
@@ -62,7 +70,7 @@ def build_where_filter(request: QueryRequest):
     conditions = []
 
     if request.document_names:
-        conditions.append(
+        conditions.append({'document_name': {'$eq': request.document_names[0]}} if len(request.document_names) == 1 else
             {
                 "$or": [
                     {"document_name": {"$eq": document_name}}
@@ -227,7 +235,7 @@ def detect_intents(question: str, mode: str) -> list[str]:
     return intents
 
 
-def rerank_results(question: str, results: list[dict], mode: str) -> list[dict]:
+def heuristic_rerank_results(question: str, results: list[dict], mode: str) -> list[dict]:
     if not results:
         return []
 
@@ -278,19 +286,19 @@ def rerank_results(question: str, results: list[dict], mode: str) -> list[dict]:
     return diversified
 
 
-def hybrid_retrieve(request: QueryRequest, mode: str) -> list[dict]:
+def legacy_hybrid_retrieve(request: QueryRequest, mode: str) -> list[dict]:
     if mode == "compare" and len(request.document_names) > 1:
         merged_results = []
 
         for document_name in request.document_names:
             scoped_request = request.model_copy(update={"document_name": document_name, "document_names": []})
-            merged_results.extend(hybrid_retrieve(scoped_request, "qa"))
+            merged_results.extend(legacy_hybrid_retrieve(scoped_request, "qa"))
 
         deduped = {}
         for item in merged_results:
             deduped[item["id"]] = item
 
-        reranked = rerank_results(request.question, list(deduped.values()), mode)
+        reranked = heuristic_rerank_results(request.question, list(deduped.values()), mode)
         return reranked[: max(request.top_k, len(request.document_names) * 2)]
 
     where_filter = build_where_filter(request)
@@ -313,8 +321,46 @@ def hybrid_retrieve(request: QueryRequest, mode: str) -> list[dict]:
         keyword_results=keyword_results,
     )
 
-    reranked = rerank_results(request.question, fused_results[:RERANK_CANDIDATES], mode)
+    reranked = heuristic_rerank_results(request.question, fused_results[:RERANK_CANDIDATES], mode)
     return reranked[: request.top_k]
+
+
+@lru_cache(maxsize=1)
+def get_cross_encoder():
+    from sentence_transformers import CrossEncoder
+    return CrossEncoder(CROSS_ENCODER_MODEL, revision=CROSS_ENCODER_REVISION, device='cpu', max_length=512)
+
+
+@lru_cache(maxsize=2)
+def document_catalog(chunk_count):
+    return catalog_from_metadatas(collection.get(include=['metadatas'])['metadatas'])
+
+
+def apply_document_routing(request):
+    catalog = document_catalog(collection.count())
+    explicit = set(request.document_names or ([request.document_name] if request.document_name else []))
+    if explicit:
+        catalog = [d for d in catalog if d['document_name'] in explicit]
+    routing = route_documents(request.question, catalog)
+    if routing['routing_applied']:
+        request.document_names = routing['documents']
+        request.document_name = None
+    return routing
+
+
+def hybrid_retrieve(request: QueryRequest, mode: str) -> list[dict]:
+    where = build_where_filter(request)
+    candidates = get_keyword_candidate_documents(where)
+    if not candidates:
+        return []
+    vector = vector_search(request.question, where, min(NEW_VECTOR_CANDIDATES, len(candidates)))
+    keyword = bm25_search(request.question, candidates, NEW_KEYWORD_CANDIDATES)
+    fused = reciprocal_rank_fusion(vector, keyword)[:NEW_RERANK_CANDIDATES]
+    pairs = [(request.question, f"Document: {v['metadata'].get('document_name', '')}; page {v['metadata'].get('page', '')}\n{v['text']}") for v in fused]
+    scores = get_cross_encoder().predict(pairs, batch_size=32, show_progress_bar=False)
+    ranked = [{**v, 'cross_encoder_score': float(s), 'rerank_score': float(s)} for v, s in zip(fused, scores)]
+    ranked.sort(key=lambda v: (-v['cross_encoder_score'], v['id']))
+    return ranked[:request.top_k]
 
 
 def build_context_block(retrieved: list[dict]) -> tuple[str, list[dict]]:
@@ -370,6 +416,8 @@ Follow these rules:
 - If multiple documents are involved, preserve document boundaries before synthesizing.
 - If information conflicts, say that explicitly.
 - Prefer concise, scan-friendly structure over long prose.
+- Start with a direct answer, followed by only the supporting details requested.
+- Keep the answer under 250 words. Avoid exhaustive subsidiary lists or unrelated figures.
 - When helpful, use bullet points or compact markdown tables.
 - {mode_instruction}
 {compare_instruction}
@@ -423,13 +471,19 @@ def build_traceability(answer: str, retrieved: list[dict]) -> list[dict]:
 
 @router.post("/query")
 def query(request: QueryRequest):
+    routing = apply_document_routing(request) if request.retrieval_pipeline == 'routed_hybrid' else {'routing_applied': False, 'notes': ['baseline_unrouted']}
     mode = detect_mode(request)
     intents = detect_intents(request.question, mode)
 
     if mode == "table_insights" and not request.content_type:
         request.content_type = "table"
 
-    retrieved = hybrid_retrieve(request, mode)
+    if request.retrieval_pipeline == 'vector':
+        retrieved = vector_search(request.question, build_where_filter(request), request.top_k)
+    elif request.retrieval_pipeline == 'legacy_hybrid':
+        retrieved = legacy_hybrid_retrieve(request, mode)
+    else:
+        retrieved = hybrid_retrieve(request, mode)
 
     if not retrieved:
         return {
@@ -437,7 +491,8 @@ def query(request: QueryRequest):
             "sources": [],
             "context": [],
             "filters_applied": build_where_filter(request),
-            "retrieval_mode": "hybrid+rereank",
+            "retrieval_mode": request.retrieval_pipeline,
+            "routing": routing,
             "mode": mode,
             "intents": intents,
             "traceability": [],
@@ -447,8 +502,8 @@ def query(request: QueryRequest):
     memory = build_memory_block(request.conversation)
     prompt = build_prompt(request.question, mode, context, memory)
 
-    response = groq_client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+    completion_kwargs = dict(
+        model=os.getenv('GROQ_MODEL', 'openai/gpt-oss-120b'),
         messages=[
             {
                 "role": "system",
@@ -461,7 +516,14 @@ def query(request: QueryRequest):
         ],
         temperature=0.2,
     )
-
+    generation_attempts = []
+    for token_budget in (8192, 16384):
+        response = groq_client.chat.completions.create(**completion_kwargs, max_completion_tokens=token_budget)
+        generation_attempts.append({'token_budget': token_budget, 'finish_reason': response.choices[0].finish_reason})
+        if response.choices[0].finish_reason == 'stop' and response.choices[0].message.content:
+            break
+    else:
+        raise HTTPException(status_code=502, detail='Generation remained incomplete after a larger token budget; no partial answer returned.')
     answer = response.choices[0].message.content
 
     source_labels = []
@@ -491,6 +553,7 @@ def query(request: QueryRequest):
             "keyword_score": item.get("keyword_score"),
             "rrf_score": item.get("rrf_score"),
             "rerank_score": item.get("rerank_score"),
+            "cross_encoder_score": item.get('cross_encoder_score'),
         }
         context_items.append(context_item)
         enriched_context_items.append(context_item)
@@ -502,7 +565,9 @@ def query(request: QueryRequest):
         "sources": source_labels,
         "context": context_items,
         "filters_applied": build_where_filter(request),
-        "retrieval_mode": "hybrid+rerank",
+        "retrieval_mode": request.retrieval_pipeline,
+        "routing": routing,
+        "generation_attempts": generation_attempts,
         "mode": mode,
         "intents": intents,
         "memory_used": bool(request.conversation),

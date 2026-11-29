@@ -1,0 +1,57 @@
+{
+  "started_utc": "2026-11-29T11:20:50.446174+00:00",
+  "model": "openai/gpt-oss-120b",
+  "status": "completed_with_missing_measurements",
+  "ragas": "0.4.4",
+  "seed": 42,
+  "source_hashes": {
+    "backend/evaluator.py": "6f847ff0b319b2cc444d1a8d6d3fb2e90dde89531f9f24f5e3dfa60d1ea88ca6",
+    "backend/hybrid_search.py": "69246770277b23d750d9efdf12ba4bff7ad579d983bd18ef1b52012d0eda14e4",
+    "backend/ingest.py": "2e4f5b7911d0e588be04751d879f11da0d98c960519fde9a5d2630d3d360f4c0",
+    "backend/main.py": "248484852610054fbb2c805b3b02884369ace43710e46fc4b365520e281a6ae2",
+    "backend/pdf_parser.py": "0a948ac335ad72ba8f2f9f214017ee07b9f980cb024a8501a87e34000653e64e",
+    "backend/retriever.py": "630c3e7c271aed23981760c79e94262e869e314f17526e6c03c7dc937b27c7b8"
+  },
+  "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "platform": "darwin",
+  "threads": 4,
+  "git_commit": "60ebaddfd5842fa9b3e963116c54531169ac3fde",
+  "dataset": {
+    "repo": "PatronusAI/financebench",
+    "revision": "e04404e3a97f69f79c14d42f24981a1c9c3bcd18",
+    "pdf_revision": "cc39aeb4afdf33909ee1412188bf89035950c2eb",
+    "dataset_sha256": "7a1c81789e0fd2f1c37057a7ec0097756d726b05e7228e68e57db8e18c54fd0b",
+    "population": 150
+  },
+  "updated_utc": "2026-11-29T12:06:22.835931+00:00",
+  "invocations": [
+    {
+      "time": "2026-11-29T12:06:15.392678+00:00",
+      "phase": "all",
+      "runner_sha256": "30fc95b8922841236a29ff9ca186dbf0c513a81dd147577298eae89f2184cdce"
+    }
+  ],
+  "hardware": {
+    "machine": "arm64",
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "processor": "arm"
+  },
+  "embedding_device": "mps:0",
+  "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "chroma_configuration": {
+    "hnsw": {
+      "space": "l2",
+      "ef_construction": 100,
+      "ef_search": 100,
+      "max_neighbors": 16,
+      "resize_factor": 1.2,
+      "sync_threshold": 1000
+    },
+    "spann": null,
+    "embedding_function": {
+      "type": "known",
+      "name": "default",
+      "config": {}
+    }
+  }
+}

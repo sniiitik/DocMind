@@ -1,0 +1,21 @@
+{
+  "excluded_from_benchmark": true,
+  "purpose": "Verify RAGAS/native Groq adapter before the benchmark judge phase",
+  "sample": {
+    "user_input": "What is Acme revenue?",
+    "retrieved_contexts": [
+      "Acme reported revenue of 10 million dollars."
+    ],
+    "reference_contexts": null,
+    "retrieved_context_ids": null,
+    "reference_context_ids": null,
+    "response": "Acme revenue is 10 million dollars.",
+    "multi_responses": null,
+    "reference": null,
+    "rubrics": null,
+    "persona_name": null,
+    "query_style": null,
+    "query_length": null
+  },
+  "faithfulness": 1.0
+}

@@ -1,0 +1,44 @@
+{
+  "sample_size": 50,
+  "configurations": {
+    "vector": {
+      "completed": 50,
+      "partially_correct": 4,
+      "faithfulness_measured": 50,
+      "answer_relevancy_measured": 50,
+      "context_precision_measured": 50,
+      "abstained": 28,
+      "wrong": 9,
+      "correct": 9
+    },
+    "legacy_hybrid": {
+      "completed": 50,
+      "wrong": 8,
+      "faithfulness_measured": 50,
+      "answer_relevancy_measured": 50,
+      "context_precision_measured": 50,
+      "abstained": 30,
+      "partially_correct": 5,
+      "correct": 7
+    },
+    "routed_hybrid": {
+      "completed": 50,
+      "wrong": 10,
+      "faithfulness_unmeasured": 1,
+      "answer_relevancy_measured": 50,
+      "context_precision_measured": 50,
+      "abstained": 20,
+      "faithfulness_measured": 49,
+      "correct": 15,
+      "partially_correct": 5
+    }
+  },
+  "actual_api_response_counts": {
+    "generation": 150,
+    "correctness": 150,
+    "ragas": 1500
+  },
+  "original_outputs_unchanged": true,
+  "routing_recomputed_without_gold": true,
+  "generator_and_judge_distinct": true
+}

@@ -1,0 +1,20 @@
+{
+  "sample_size": 50,
+  "pdfs": 38,
+  "answered": {
+    "vector": 50,
+    "hybrid": 49
+  },
+  "successful_generation_calls": {
+    "vector": 50,
+    "hybrid": 49
+  },
+  "metrics": {
+    "vector/faithfulness": 50,
+    "vector/answer_relevancy": 50,
+    "vector/context_precision": 50,
+    "hybrid/faithfulness": 49,
+    "hybrid/answer_relevancy": 49,
+    "hybrid/context_precision": 49
+  }
+}

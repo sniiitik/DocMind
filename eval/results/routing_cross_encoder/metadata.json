@@ -1,0 +1,55 @@
+{
+  "started_utc": "2026-11-29T12:24:48.389327+00:00",
+  "status": "finished_with_missing_measurements",
+  "source_hashes": {
+    "backend/document_routing.py": "666371a96e7fc24e6e29aaf806b36a872ac202937f6941b288e6e1f455047927",
+    "backend/evaluator.py": "6f847ff0b319b2cc444d1a8d6d3fb2e90dde89531f9f24f5e3dfa60d1ea88ca6",
+    "backend/hybrid_search.py": "69246770277b23d750d9efdf12ba4bff7ad579d983bd18ef1b52012d0eda14e4",
+    "backend/ingest.py": "233b0251479cac41516d8a45147bc9a21c791e2ea98dd1c3ff217e402fce9f5b",
+    "backend/main.py": "248484852610054fbb2c805b3b02884369ace43710e46fc4b365520e281a6ae2",
+    "backend/pdf_parser.py": "0a948ac335ad72ba8f2f9f214017ee07b9f980cb024a8501a87e34000653e64e",
+    "backend/retriever.py": "5069c71a2613f9adb4778a3a7223b88992b785b208c7d4229aebf91b768daf09"
+  },
+  "sample_sha256": "356c374d9e2d730cff840e91856e8b65a9463f23703233512bcd80e36f90ae05",
+  "generator": "openai/gpt-oss-120b",
+  "judge": "qwen/qwen3.8-27b",
+  "seed": 42,
+  "ragas": "0.4.4",
+  "cross_encoder_model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "cross_encoder_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+  "runner_sha256": "a2d3e3de1d4add2d999567421e1529825eee4bcada21da35ab38fe37a4525ecd",
+  "pdf_count": 38,
+  "chunk_count": 25823,
+  "embedding_device": "mps:0",
+  "chroma_configuration": {
+    "hnsw": {
+      "space": "l2",
+      "ef_construction": 100,
+      "ef_search": 100,
+      "max_neighbors": 16,
+      "resize_factor": 1.2,
+      "sync_threshold": 1000
+    },
+    "spann": null,
+    "embedding_function": {
+      "type": "known",
+      "name": "default",
+      "config": {}
+    }
+  },
+  "updated_utc": "2026-11-29T12:43:15.711732+00:00",
+  "measurement_runner_sha256": "a3fdf399ec562cb9f2cced3699d7e5bb1ec1bba3c087c42c1dd0fd12fac27711",
+  "invocations": [
+    {
+      "time": "2026-11-29T12:43:15.455225+00:00",
+      "phase": "report",
+      "runner_sha256": "a2d3e3de1d4add2d999567421e1529825eee4bcada21da35ab38fe37a4525ecd"
+    }
+  ],
+  "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "hardware": {
+    "machine": "arm64",
+    "os": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "torch_threads": 4
+}

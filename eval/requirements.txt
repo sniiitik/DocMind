@@ -1,0 +1,6 @@
+-c backend-constraints.txt
+ragas==0.4.4
+datasets==5.0.1
+openai==2.54.0
+langchain-openai==1.1.12
+instructor==1.16.0

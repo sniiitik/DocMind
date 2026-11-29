@@ -13,6 +13,7 @@ from langchain_community.document_loaders import TextLoader
 from langchain_huggingface import HuggingFaceEmbeddings
 
 from pdf_parser import extract_pdf_pages_with_tables
+from document_routing import document_metadata, invalidate_document_catalog
 
 
 router = APIRouter()
@@ -65,6 +66,7 @@ def delete_existing_document(filename: str) -> int:
 
     if ids_to_delete:
         collection.delete(ids=ids_to_delete)
+        invalidate_document_catalog()
 
     return len(ids_to_delete)
 
@@ -125,6 +127,7 @@ def sanitize_metadatas(metadatas: List[dict]) -> List[dict]:
     cleaned = []
 
     for metadata in metadatas:
+        metadata = {**document_metadata(metadata.get('document_name') or metadata.get('source') or ''), **metadata}
         cleaned.append(
             {
                 key: sanitize_metadata_value(value)
@@ -262,6 +265,7 @@ async def ingest_document(file: UploadFile = File(...)):
             metadatas=metadatas,
             ids=ids,
         )
+        invalidate_document_catalog()
 
         table_chunks = sum(1 for metadata in metadatas if metadata["content_type"] == "table")
         text_chunks = sum(1 for metadata in metadatas if metadata["content_type"] == "text")

@@ -1,0 +1,1720 @@
+2026-11-29 16:50:51,591 INFO PDF ready: 3M_2018_10K
+2026-11-29 16:50:51,853 INFO PDF ready: ADOBE_2015_10K
+2026-11-29 16:50:52,068 INFO PDF ready: 3M_2022_10K
+2026-11-29 16:50:52,672 INFO PDF ready: ADOBE_2022_10K
+2026-11-29 16:50:52,874 INFO PDF ready: 3M_2023Q2_10Q
+2026-11-29 16:50:53,342 INFO PDF ready: AMCOR_2023Q4_EARNINGS
+2026-11-29 16:50:53,918 INFO PDF ready: ADOBE_2016_10K
+2026-11-29 16:50:53,928 INFO PDF ready: ADOBE_2017_10K
+2026-11-29 16:50:54,297 INFO PDF ready: AMCOR_2023_10K
+2026-11-29 16:50:54,368 INFO PDF ready: AES_2022_10K
+2026-11-29 16:50:56,254 INFO PDF ready: AMD_2022_10K
+2026-11-29 16:50:56,530 INFO PDF ready: BESTBUY_2023_10K
+2026-11-29 16:50:56,767 INFO PDF ready: AMERICANEXPRESS_2022_10K
+2026-11-29 16:50:57,039 INFO PDF ready: BESTBUY_2024Q2_10Q
+2026-11-29 16:50:58,172 INFO PDF ready: BLOCK_2020_10K
+2026-11-29 16:50:58,175 INFO PDF ready: BLOCK_2016_10K
+2026-11-29 16:50:59,572 INFO PDF ready: BOEING_2022_10K
+2026-11-29 16:50:59,683 INFO PDF ready: AMERICANWATERWORKS_2022_10K
+2026-11-29 16:51:00,100 INFO PDF ready: COCACOLA_2017_10K
+2026-11-29 16:51:00,678 INFO PDF ready: FOOTLOCKER_2022_8K_dated_2022-08-19
+2026-11-29 16:51:01,490 INFO PDF ready: CVSHEALTH_2022_10K
+2026-11-29 16:51:02,638 INFO PDF ready: JOHNSON_JOHNSON_2022_10K
+2026-11-29 16:51:03,249 INFO PDF ready: GENERALMILLS_2020_10K
+2026-11-29 16:51:03,473 INFO PDF ready: JPMORGAN_2021Q1_10Q
+2026-11-29 16:51:03,873 INFO PDF ready: JPMORGAN_2022Q2_10Q
+2026-11-29 16:51:04,066 INFO PDF ready: MGMRESORTS_2022Q4_EARNINGS
+2026-11-29 16:51:04,247 INFO PDF ready: MGMRESORTS_2020_10K
+2026-11-29 16:51:04,598 INFO PDF ready: COCACOLA_2021_10K
+2026-11-29 16:51:04,674 INFO PDF ready: MGMRESORTS_2022_10K
+2026-11-29 16:51:04,749 INFO PDF ready: MGMRESORTS_2023Q2_10Q
+2026-11-29 16:51:04,952 INFO PDF ready: MICROSOFT_2023_10K
+2026-11-29 16:51:05,315 INFO PDF ready: NIKE_2018_10K
+2026-11-29 16:51:05,624 INFO PDF ready: PEPSICO_2023Q1_EARNINGS
+2026-11-29 16:51:05,708 INFO PDF ready: Pfizer_2023Q2_10Q
+2026-11-29 16:51:05,822 INFO PDF ready: ULTABEAUTY_2023Q4_EARNINGS
+2026-11-29 16:51:06,065 INFO PDF ready: PEPSICO_2022_10K
+2026-11-29 16:51:06,348 INFO PDF ready: VERIZON_2022_10K
+2026-11-29 16:51:06,840 INFO PDF ready: ULTABEAUTY_2023_10K
+2026-11-29 16:51:10,503 INFO Use pytorch device_name: mps
+2026-11-29 16:51:10,504 INFO Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-11-29 16:51:10,791 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:10,793 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-29 16:51:10,807 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:11,035 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:11,056 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:11,274 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:11,295 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:11,522 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:11,557 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md "HTTP/1.1 200 OK"
+2026-11-29 16:51:11,797 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:11,832 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:12,044 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:12,061 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:12,283 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-11-29 16:51:12,508 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:12,562 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:12,881 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:12,895 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:13,121 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:13,188 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:13,434 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-29 16:51:13,694 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-29 16:51:13,958 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:13,973 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:14,200 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-29 16:51:14,701 INFO Use pytorch device_name: mps
+2026-11-29 16:51:14,701 INFO Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-11-29 16:51:14,911 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:14,960 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:15,187 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:15,202 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:15,434 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:15,465 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:15,687 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:15,731 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md "HTTP/1.1 200 OK"
+2026-11-29 16:51:15,969 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:16,003 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:16,236 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:16,259 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:16,479 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-11-29 16:51:16,700 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:16,718 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:16,967 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:16,983 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:17,196 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:17,218 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:17,477 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-29 16:51:17,706 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-29 16:51:17,961 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 16:51:17,980 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-11-29 16:51:18,199 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-29 16:51:18,343 INFO Ingesting 3M_2018_10K via normal table-aware ingestion
+2026-11-29 16:51:53,013 INFO Ingested 3M_2018_10K: {'message': 'Ingested 884 chunks from 3M_2018_10K.pdf', 'document': '3M_2018_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 884, 'text_chunks': 677, 'table_chunks': 207}
+2026-11-29 16:51:53,014 INFO Ingesting 3M_2022_10K via normal table-aware ingestion
+2026-11-29 16:52:33,406 INFO Ingested 3M_2022_10K: {'message': 'Ingested 1220 chunks from 3M_2022_10K.pdf', 'document': '3M_2022_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 1220, 'text_chunks': 1029, 'table_chunks': 191}
+2026-11-29 16:52:33,407 INFO Ingesting 3M_2023Q2_10Q via normal table-aware ingestion
+2026-11-29 16:52:50,276 INFO Ingested 3M_2023Q2_10Q: {'message': 'Ingested 501 chunks from 3M_2023Q2_10Q.pdf', 'document': '3M_2023Q2_10Q.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 501, 'text_chunks': 396, 'table_chunks': 105}
+2026-11-29 16:52:50,277 INFO Ingesting ADOBE_2015_10K via normal table-aware ingestion
+2026-11-29 16:53:13,375 INFO Ingested ADOBE_2015_10K: {'message': 'Ingested 693 chunks from ADOBE_2015_10K.pdf', 'document': 'ADOBE_2015_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 693, 'text_chunks': 521, 'table_chunks': 172}
+2026-11-29 16:53:13,376 INFO Ingesting ADOBE_2016_10K via normal table-aware ingestion
+2026-11-29 16:53:33,585 INFO Ingested ADOBE_2016_10K: {'message': 'Ingested 591 chunks from ADOBE_2016_10K.pdf', 'document': 'ADOBE_2016_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 591, 'text_chunks': 464, 'table_chunks': 127}
+2026-11-29 16:53:33,586 INFO Ingesting ADOBE_2017_10K via normal table-aware ingestion
+2026-11-29 16:53:53,337 INFO Ingested ADOBE_2017_10K: {'message': 'Ingested 567 chunks from ADOBE_2017_10K.pdf', 'document': 'ADOBE_2017_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 567, 'text_chunks': 439, 'table_chunks': 128}
+2026-11-29 16:53:53,338 INFO Ingesting ADOBE_2022_10K via normal table-aware ingestion
+2026-11-29 16:54:09,470 INFO Ingested ADOBE_2022_10K: {'message': 'Ingested 511 chunks from ADOBE_2022_10K.pdf', 'document': 'ADOBE_2022_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 511, 'text_chunks': 421, 'table_chunks': 90}
+2026-11-29 16:54:09,471 INFO Ingesting AES_2022_10K via normal table-aware ingestion
+2026-11-29 16:54:56,940 INFO Ingested AES_2022_10K: {'message': 'Ingested 1307 chunks from AES_2022_10K.pdf', 'document': 'AES_2022_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 1307, 'text_chunks': 1006, 'table_chunks': 301}
+2026-11-29 16:54:56,941 INFO Ingesting AMCOR_2023Q4_EARNINGS via normal table-aware ingestion
+2026-11-29 16:55:00,117 INFO Ingested AMCOR_2023Q4_EARNINGS: {'message': 'Ingested 74 chunks from AMCOR_2023Q4_EARNINGS.pdf', 'document': 'AMCOR_2023Q4_EARNINGS.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 74, 'text_chunks': 53, 'table_chunks': 21}
+2026-11-29 16:55:00,119 INFO Ingesting AMCOR_2023_10K via normal table-aware ingestion
+2026-11-29 16:55:23,151 INFO Ingested AMCOR_2023_10K: {'message': 'Ingested 708 chunks from AMCOR_2023_10K.pdf', 'document': 'AMCOR_2023_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 708, 'text_chunks': 553, 'table_chunks': 155}
+2026-11-29 16:55:23,152 INFO Ingesting AMD_2022_10K via normal table-aware ingestion
+2026-11-29 16:55:40,586 INFO Ingested AMD_2022_10K: {'message': 'Ingested 548 chunks from AMD_2022_10K.pdf', 'document': 'AMD_2022_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 548, 'text_chunks': 465, 'table_chunks': 83}
+2026-11-29 16:55:40,587 INFO Ingesting AMERICANEXPRESS_2022_10K via normal table-aware ingestion
+2026-11-29 16:56:17,953 INFO Ingested AMERICANEXPRESS_2022_10K: {'message': 'Ingested 1122 chunks from AMERICANEXPRESS_2022_10K.pdf', 'document': 'AMERICANEXPRESS_2022_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 1122, 'text_chunks': 924, 'table_chunks': 198}
+2026-11-29 16:56:17,955 INFO Ingesting AMERICANWATERWORKS_2022_10K via normal table-aware ingestion
+2026-11-29 16:57:00,817 INFO Ingested AMERICANWATERWORKS_2022_10K: {'message': 'Ingested 1331 chunks from AMERICANWATERWORKS_2022_10K.pdf', 'document': 'AMERICANWATERWORKS_2022_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 1331, 'text_chunks': 1140, 'table_chunks': 191}
+2026-11-29 16:57:00,821 INFO Ingesting BESTBUY_2023_10K via normal table-aware ingestion
+2026-11-29 16:57:17,166 INFO Ingested BESTBUY_2023_10K: {'message': 'Ingested 441 chunks from BESTBUY_2023_10K.pdf', 'document': 'BESTBUY_2023_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 441, 'text_chunks': 339, 'table_chunks': 102}
+2026-11-29 16:57:17,167 INFO Ingesting BESTBUY_2024Q2_10Q via normal table-aware ingestion
+2026-11-29 16:57:25,163 INFO Ingested BESTBUY_2024Q2_10Q: {'message': 'Ingested 172 chunks from BESTBUY_2024Q2_10Q.pdf', 'document': 'BESTBUY_2024Q2_10Q.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 172, 'text_chunks': 115, 'table_chunks': 57}
+2026-11-29 16:57:25,165 INFO Ingesting BLOCK_2016_10K via normal table-aware ingestion
+2026-11-29 16:57:44,082 INFO Ingested BLOCK_2016_10K: {'message': 'Ingested 551 chunks from BLOCK_2016_10K.pdf', 'document': 'BLOCK_2016_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 551, 'text_chunks': 431, 'table_chunks': 120}
+2026-11-29 16:57:44,084 INFO Ingesting BLOCK_2020_10K via normal table-aware ingestion
+2026-11-29 16:58:07,931 INFO Ingested BLOCK_2020_10K: {'message': 'Ingested 749 chunks from BLOCK_2020_10K.pdf', 'document': 'BLOCK_2020_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 749, 'text_chunks': 601, 'table_chunks': 148}
+2026-11-29 16:58:07,933 INFO Ingesting BOEING_2022_10K via normal table-aware ingestion
+2026-11-29 16:58:32,680 INFO Ingested BOEING_2022_10K: {'message': 'Ingested 725 chunks from BOEING_2022_10K.pdf', 'document': 'BOEING_2022_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 725, 'text_chunks': 585, 'table_chunks': 140}
+2026-11-29 16:58:32,682 INFO Ingesting COCACOLA_2017_10K via normal table-aware ingestion
+2026-11-29 16:59:12,816 INFO Ingested COCACOLA_2017_10K: {'message': 'Ingested 1037 chunks from COCACOLA_2017_10K.pdf', 'document': 'COCACOLA_2017_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 1037, 'text_chunks': 815, 'table_chunks': 222}
+2026-11-29 16:59:12,839 INFO Ingesting COCACOLA_2021_10K via normal table-aware ingestion
+2026-11-29 16:59:45,850 INFO Ingested COCACOLA_2021_10K: {'message': 'Ingested 946 chunks from COCACOLA_2021_10K.pdf', 'document': 'COCACOLA_2021_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 946, 'text_chunks': 773, 'table_chunks': 173}
+2026-11-29 16:59:45,852 INFO Ingesting CVSHEALTH_2022_10K via normal table-aware ingestion
+2026-11-29 17:00:23,894 INFO Ingested CVSHEALTH_2022_10K: {'message': 'Ingested 1093 chunks from CVSHEALTH_2022_10K.pdf', 'document': 'CVSHEALTH_2022_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 1093, 'text_chunks': 948, 'table_chunks': 145}
+2026-11-29 17:00:23,920 INFO Ingesting FOOTLOCKER_2022_8K_dated_2022-08-19 via normal table-aware ingestion
+2026-11-29 17:00:27,756 INFO Ingested FOOTLOCKER_2022_8K_dated_2022-08-19: {'message': 'Ingested 98 chunks from FOOTLOCKER_2022_8K_dated_2022-08-19.pdf', 'document': 'FOOTLOCKER_2022_8K_dated_2022-08-19.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 98, 'text_chunks': 96, 'table_chunks': 2}
+2026-11-29 17:00:27,758 INFO Ingesting GENERALMILLS_2020_10K via normal table-aware ingestion
+2026-11-29 17:00:52,353 INFO Ingested GENERALMILLS_2020_10K: {'message': 'Ingested 633 chunks from GENERALMILLS_2020_10K.pdf', 'document': 'GENERALMILLS_2020_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 633, 'text_chunks': 476, 'table_chunks': 157}
+2026-11-29 17:00:52,355 INFO Ingesting JOHNSON_JOHNSON_2022_10K via normal table-aware ingestion
+2026-11-29 17:01:17,342 INFO Ingested JOHNSON_JOHNSON_2022_10K: {'message': 'Ingested 738 chunks from JOHNSON_JOHNSON_2022_10K.pdf', 'document': 'JOHNSON_JOHNSON_2022_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 738, 'text_chunks': 589, 'table_chunks': 149}
+2026-11-29 17:01:17,344 INFO Ingesting JPMORGAN_2021Q1_10Q via normal table-aware ingestion
+2026-11-29 17:01:58,923 INFO Ingested JPMORGAN_2021Q1_10Q: {'message': 'Ingested 1023 chunks from JPMORGAN_2021Q1_10Q.pdf', 'document': 'JPMORGAN_2021Q1_10Q.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 1023, 'text_chunks': 694, 'table_chunks': 329}
+2026-11-29 17:01:58,925 INFO Ingesting JPMORGAN_2022Q2_10Q via normal table-aware ingestion
+2026-11-29 17:02:45,596 INFO Ingested JPMORGAN_2022Q2_10Q: {'message': 'Ingested 1138 chunks from JPMORGAN_2022Q2_10Q.pdf', 'document': 'JPMORGAN_2022Q2_10Q.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 1138, 'text_chunks': 741, 'table_chunks': 397}
+2026-11-29 17:02:45,599 INFO Ingesting MGMRESORTS_2020_10K via normal table-aware ingestion
+2026-11-29 17:03:13,285 INFO Ingested MGMRESORTS_2020_10K: {'message': 'Ingested 838 chunks from MGMRESORTS_2020_10K.pdf', 'document': 'MGMRESORTS_2020_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 838, 'text_chunks': 665, 'table_chunks': 173}
+2026-11-29 17:03:13,287 INFO Ingesting MGMRESORTS_2022Q4_EARNINGS via normal table-aware ingestion
+2026-11-29 17:03:16,938 INFO Ingested MGMRESORTS_2022Q4_EARNINGS: {'message': 'Ingested 76 chunks from MGMRESORTS_2022Q4_EARNINGS.pdf', 'document': 'MGMRESORTS_2022Q4_EARNINGS.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 76, 'text_chunks': 57, 'table_chunks': 19}
+2026-11-29 17:03:16,940 INFO Ingesting MGMRESORTS_2022_10K via normal table-aware ingestion
+2026-11-29 17:03:47,803 INFO Ingested MGMRESORTS_2022_10K: {'message': 'Ingested 930 chunks from MGMRESORTS_2022_10K.pdf', 'document': 'MGMRESORTS_2022_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 930, 'text_chunks': 788, 'table_chunks': 142}
+2026-11-29 17:03:47,805 INFO Ingesting MGMRESORTS_2023Q2_10Q via normal table-aware ingestion
+2026-11-29 17:03:58,545 INFO Ingested MGMRESORTS_2023Q2_10Q: {'message': 'Ingested 277 chunks from MGMRESORTS_2023Q2_10Q.pdf', 'document': 'MGMRESORTS_2023Q2_10Q.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 277, 'text_chunks': 200, 'table_chunks': 77}
+2026-11-29 17:03:58,547 INFO Ingesting MICROSOFT_2023_10K via normal table-aware ingestion
+2026-11-29 17:04:16,949 INFO Ingested MICROSOFT_2023_10K: {'message': 'Ingested 547 chunks from MICROSOFT_2023_10K.pdf', 'document': 'MICROSOFT_2023_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 547, 'text_chunks': 417, 'table_chunks': 130}
+2026-11-29 17:04:16,951 INFO Ingesting NIKE_2018_10K via normal table-aware ingestion
+2026-11-29 17:04:37,704 INFO Ingested NIKE_2018_10K: {'message': 'Ingested 560 chunks from NIKE_2018_10K.pdf', 'document': 'NIKE_2018_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 560, 'text_chunks': 441, 'table_chunks': 119}
+2026-11-29 17:04:37,706 INFO Ingesting PEPSICO_2022_10K via normal table-aware ingestion
+2026-11-29 17:05:27,050 INFO Ingested PEPSICO_2022_10K: {'message': 'Ingested 1542 chunks from PEPSICO_2022_10K.pdf', 'document': 'PEPSICO_2022_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 1542, 'text_chunks': 1381, 'table_chunks': 161}
+2026-11-29 17:05:27,058 INFO Ingesting PEPSICO_2023Q1_EARNINGS via normal table-aware ingestion
+2026-11-29 17:05:30,953 INFO Ingested PEPSICO_2023Q1_EARNINGS: {'message': 'Ingested 66 chunks from PEPSICO_2023Q1_EARNINGS.pdf', 'document': 'PEPSICO_2023Q1_EARNINGS.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 66, 'text_chunks': 42, 'table_chunks': 24}
+2026-11-29 17:05:30,965 INFO Ingesting Pfizer_2023Q2_10Q via normal table-aware ingestion
+2026-11-29 17:05:50,845 INFO Ingested Pfizer_2023Q2_10Q: {'message': 'Ingested 421 chunks from Pfizer_2023Q2_10Q.pdf', 'document': 'Pfizer_2023Q2_10Q.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 421, 'text_chunks': 306, 'table_chunks': 115}
+2026-11-29 17:05:50,874 INFO Ingesting ULTABEAUTY_2023Q4_EARNINGS via normal table-aware ingestion
+2026-11-29 17:05:54,066 INFO Ingested ULTABEAUTY_2023Q4_EARNINGS: {'message': 'Ingested 40 chunks from ULTABEAUTY_2023Q4_EARNINGS.pdf', 'document': 'ULTABEAUTY_2023Q4_EARNINGS.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 40, 'text_chunks': 25, 'table_chunks': 15}
+2026-11-29 17:05:54,069 INFO Ingesting ULTABEAUTY_2023_10K via normal table-aware ingestion
+2026-11-29 17:06:09,841 INFO Ingested ULTABEAUTY_2023_10K: {'message': 'Ingested 441 chunks from ULTABEAUTY_2023_10K.pdf', 'document': 'ULTABEAUTY_2023_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 441, 'text_chunks': 354, 'table_chunks': 87}
+2026-11-29 17:06:09,844 INFO Ingesting VERIZON_2022_10K via normal table-aware ingestion
+2026-11-29 17:06:33,866 INFO Ingested VERIZON_2022_10K: {'message': 'Ingested 684 chunks from VERIZON_2022_10K.pdf', 'document': 'VERIZON_2022_10K.pdf', 'deleted_existing_chunks': 0, 'chunks_added': 684, 'text_chunks': 550, 'table_chunks': 134}
+2026-11-29 17:06:37,696 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:06:37,961 INFO Generated financebench_id_00601 vector in 2.65s
+2026-11-29 17:06:41,862 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:06:42,004 INFO Generated financebench_id_00601 hybrid in 4.04s
+2026-11-29 17:06:45,278 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:06:45,610 INFO Generated financebench_id_00222 hybrid in 3.61s
+2026-11-29 17:06:46,020 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:06:46,195 INFO Generated financebench_id_00222 vector in 0.58s
+2026-11-29 17:06:47,115 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:06:47,273 INFO Generated financebench_id_01279 vector in 1.08s
+2026-11-29 17:06:49,845 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:06:50,051 INFO Generated financebench_id_01279 hybrid in 2.78s
+2026-11-29 17:06:53,543 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:06:53,792 INFO Generated financebench_id_01107 hybrid in 3.74s
+2026-11-29 17:06:54,180 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:06:54,371 INFO Generated financebench_id_01107 vector in 0.58s
+2026-11-29 17:06:56,119 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:06:56,353 INFO Generated financebench_id_01009 vector in 1.98s
+2026-11-29 17:07:07,577 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:07,583 ERROR Generation failed financebench_id_01009 hybrid: ValueError: Incomplete completion: length
+2026-11-29 17:07:11,463 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:11,633 INFO Generated financebench_id_00684 hybrid in 4.04s
+2026-11-29 17:07:12,127 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:12,270 INFO Generated financebench_id_00684 vector in 0.64s
+2026-11-29 17:07:12,793 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:13,005 INFO Generated financebench_id_00585 vector in 0.73s
+2026-11-29 17:07:16,333 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:16,561 INFO Generated financebench_id_00585 hybrid in 3.55s
+2026-11-29 17:07:20,824 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:20,992 INFO Generated financebench_id_07507 hybrid in 4.43s
+2026-11-29 17:07:21,349 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:21,415 INFO Generated financebench_id_07507 vector in 0.42s
+2026-11-29 17:07:21,946 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:22,151 INFO Generated financebench_id_00540 vector in 0.73s
+2026-11-29 17:07:25,753 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:25,870 INFO Generated financebench_id_00540 hybrid in 3.72s
+2026-11-29 17:07:29,362 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:29,447 INFO Generated financebench_id_03473 hybrid in 3.57s
+2026-11-29 17:07:30,428 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:30,492 INFO Generated financebench_id_03473 vector in 1.04s
+2026-11-29 17:07:31,089 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:31,244 INFO Generated financebench_id_00288 vector in 0.75s
+2026-11-29 17:07:34,264 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:34,503 INFO Generated financebench_id_00288 hybrid in 3.26s
+2026-11-29 17:07:37,373 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:37,446 INFO Generated financebench_id_00283 hybrid in 2.94s
+2026-11-29 17:07:37,763 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:37,849 INFO Generated financebench_id_00283 vector in 0.40s
+2026-11-29 17:07:38,197 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:38,358 INFO Generated financebench_id_00552 vector in 0.50s
+2026-11-29 17:07:40,690 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:40,771 INFO Generated financebench_id_00552 hybrid in 2.41s
+2026-11-29 17:07:43,799 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:44,007 INFO Generated financebench_id_00956 hybrid in 3.23s
+2026-11-29 17:07:44,421 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:44,660 INFO Generated financebench_id_00956 vector in 0.65s
+2026-11-29 17:07:45,614 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:45,891 INFO Generated financebench_id_01077 vector in 1.23s
+2026-11-29 17:07:48,352 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:48,651 INFO Generated financebench_id_01077 hybrid in 2.76s
+2026-11-29 17:07:51,731 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:51,931 INFO Generated financebench_id_04735 hybrid in 3.28s
+2026-11-29 17:07:52,405 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:52,598 INFO Generated financebench_id_04735 vector in 0.66s
+2026-11-29 17:07:53,212 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:53,408 INFO Generated financebench_id_10420 vector in 0.81s
+2026-11-29 17:07:56,326 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:56,411 INFO Generated financebench_id_10420 hybrid in 3.00s
+2026-11-29 17:07:59,339 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:07:59,810 INFO Generated financebench_id_00839 hybrid in 3.39s
+2026-11-29 17:08:00,446 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:00,680 INFO Generated financebench_id_00839 vector in 0.87s
+2026-11-29 17:08:01,249 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:01,343 INFO Generated financebench_id_03471 vector in 0.66s
+2026-11-29 17:08:04,243 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:04,437 INFO Generated financebench_id_03471 hybrid in 3.09s
+2026-11-29 17:08:08,096 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:08,217 INFO Generated financebench_id_00995 hybrid in 3.77s
+2026-11-29 17:08:09,222 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:09,415 INFO Generated financebench_id_00995 vector in 1.19s
+2026-11-29 17:08:09,827 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:10,026 INFO Generated financebench_id_03856 vector in 0.61s
+2026-11-29 17:08:12,825 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:12,913 INFO Generated financebench_id_03856 hybrid in 2.88s
+2026-11-29 17:08:16,491 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:16,814 INFO Generated financebench_id_01290 hybrid in 3.89s
+2026-11-29 17:08:17,612 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:17,886 INFO Generated financebench_id_01290 vector in 1.07s
+2026-11-29 17:08:18,373 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:18,667 INFO Generated financebench_id_00070 vector in 0.78s
+2026-11-29 17:08:20,898 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:20,980 INFO Generated financebench_id_00070 hybrid in 2.31s
+2026-11-29 17:08:23,716 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:23,908 INFO Generated financebench_id_02119 hybrid in 2.92s
+2026-11-29 17:08:24,275 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:24,545 INFO Generated financebench_id_02119 vector in 0.63s
+2026-11-29 17:08:24,936 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:25,173 INFO Generated financebench_id_03029 vector in 0.62s
+2026-11-29 17:08:27,806 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:28,008 INFO Generated financebench_id_03029 hybrid in 2.83s
+2026-11-29 17:08:31,384 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:31,591 INFO Generated financebench_id_00517 hybrid in 3.58s
+2026-11-29 17:08:32,458 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:32,726 INFO Generated financebench_id_00517 vector in 1.13s
+2026-11-29 17:08:33,812 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:33,989 INFO Generated financebench_id_01928 vector in 1.26s
+2026-11-29 17:08:36,672 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:36,893 INFO Generated financebench_id_01928 hybrid in 2.90s
+2026-11-29 17:08:40,052 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:40,130 INFO Generated financebench_id_00941 hybrid in 3.23s
+2026-11-29 17:08:40,686 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:40,760 INFO Generated financebench_id_00941 vector in 0.62s
+2026-11-29 17:08:41,398 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:41,599 INFO Generated financebench_id_00735 vector in 0.83s
+2026-11-29 17:08:43,953 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:44,130 INFO Generated financebench_id_00735 hybrid in 2.52s
+2026-11-29 17:08:47,046 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:47,218 INFO Generated financebench_id_09724 hybrid in 3.08s
+2026-11-29 17:08:48,150 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:08:48,347 INFO Generated financebench_id_09724 vector in 1.12s
+2026-11-29 17:09:01,613 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:02,080 INFO Generated financebench_id_00499 vector in 13.73s
+2026-11-29 17:09:06,028 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:06,207 INFO Generated financebench_id_00499 hybrid in 4.12s
+2026-11-29 17:09:09,566 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:09,858 INFO Generated financebench_id_00591 hybrid in 3.64s
+2026-11-29 17:09:10,890 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:11,068 INFO Generated financebench_id_00591 vector in 1.20s
+2026-11-29 17:09:11,547 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:11,623 INFO Generated financebench_id_04660 vector in 0.55s
+2026-11-29 17:09:14,386 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:14,602 INFO Generated financebench_id_04660 hybrid in 2.97s
+2026-11-29 17:09:18,089 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:18,346 INFO Generated financebench_id_04302 hybrid in 3.74s
+2026-11-29 17:09:19,424 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:19,493 INFO Generated financebench_id_04302 vector in 1.14s
+2026-11-29 17:09:20,268 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:20,451 INFO Generated financebench_id_00407 vector in 0.95s
+2026-11-29 17:09:22,901 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:22,989 INFO Generated financebench_id_00407 hybrid in 2.53s
+2026-11-29 17:09:25,564 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:25,782 INFO Generated financebench_id_00382 hybrid in 2.78s
+2026-11-29 17:09:26,118 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:26,288 INFO Generated financebench_id_00382 vector in 0.50s
+2026-11-29 17:09:26,890 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:27,048 INFO Generated financebench_id_00807 vector in 0.75s
+2026-11-29 17:09:29,999 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:30,181 INFO Generated financebench_id_00807 hybrid in 3.12s
+2026-11-29 17:09:33,137 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:33,366 INFO Generated financebench_id_00394 hybrid in 3.17s
+2026-11-29 17:09:33,764 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:33,859 INFO Generated financebench_id_00394 vector in 0.48s
+2026-11-29 17:09:34,549 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:34,623 INFO Generated financebench_id_00757 vector in 0.75s
+2026-11-29 17:09:37,071 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:37,308 INFO Generated financebench_id_00757 hybrid in 2.67s
+2026-11-29 17:09:39,816 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:39,905 INFO Generated financebench_id_07661 hybrid in 2.59s
+2026-11-29 17:09:40,225 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:40,441 INFO Generated financebench_id_07661 vector in 0.52s
+2026-11-29 17:09:40,810 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:40,892 INFO Generated financebench_id_00746 vector in 0.44s
+2026-11-29 17:09:43,286 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:43,368 INFO Generated financebench_id_00746 hybrid in 2.46s
+2026-11-29 17:09:45,879 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:46,051 INFO Generated financebench_id_01476 hybrid in 2.67s
+2026-11-29 17:09:46,427 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:46,514 INFO Generated financebench_id_01476 vector in 0.45s
+2026-11-29 17:09:46,867 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:46,974 INFO Generated financebench_id_00669 vector in 0.44s
+2026-11-29 17:09:49,592 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:49,817 INFO Generated financebench_id_00669 hybrid in 2.83s
+2026-11-29 17:09:52,417 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:52,611 INFO Generated financebench_id_04481 hybrid in 2.78s
+2026-11-29 17:09:53,111 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:53,353 INFO Generated financebench_id_04481 vector in 0.73s
+2026-11-29 17:09:53,912 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:54,111 INFO Generated financebench_id_00216 vector in 0.75s
+2026-11-29 17:09:57,061 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:57,160 INFO Generated financebench_id_00216 hybrid in 3.04s
+2026-11-29 17:09:59,634 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:09:59,808 INFO Generated financebench_id_01964 hybrid in 2.63s
+2026-11-29 17:10:00,450 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:00,720 INFO Generated financebench_id_01964 vector in 0.90s
+2026-11-29 17:10:02,172 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:02,601 INFO Generated financebench_id_01028 vector in 1.87s
+2026-11-29 17:10:05,802 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:06,128 INFO Generated financebench_id_01028 hybrid in 3.51s
+2026-11-29 17:10:08,848 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:09,053 INFO Generated financebench_id_01254 hybrid in 2.91s
+2026-11-29 17:10:09,462 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:09,540 INFO Generated financebench_id_01254 vector in 0.48s
+2026-11-29 17:10:10,055 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:10,226 INFO Generated financebench_id_00460 vector in 0.67s
+2026-11-29 17:10:13,272 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:13,511 INFO Generated financebench_id_00460 hybrid in 3.27s
+2026-11-29 17:10:16,199 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:16,413 INFO Generated financebench_id_03849 hybrid in 2.89s
+2026-11-29 17:10:16,765 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:16,867 INFO Generated financebench_id_03849 vector in 0.44s
+2026-11-29 17:10:20,773 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:22,706 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:22,712 INFO Scored financebench_id_00601/vector faithfulness: 0.6667
+2026-11-29 17:10:23,140 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:23,489 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:23,998 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:24,161 INFO Scored financebench_id_00601/vector answer_relevancy: 0.7503
+2026-11-29 17:10:24,565 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:25,128 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:25,538 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:26,052 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:26,515 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:26,520 INFO Scored financebench_id_00601/vector context_precision: 0.5000
+2026-11-29 17:10:27,519 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:29,254 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:29,260 INFO Scored financebench_id_00601/hybrid faithfulness: 1.0000
+2026-11-29 17:10:29,606 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:30,046 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:30,355 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:30,525 INFO Scored financebench_id_00601/hybrid answer_relevancy: 0.8076
+2026-11-29 17:10:30,965 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:32,653 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:33,063 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:33,530 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:33,972 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:33,980 INFO Scored financebench_id_00601/hybrid context_precision: 0.5000
+2026-11-29 17:10:34,826 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:36,039 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:36,044 INFO Scored financebench_id_00222/hybrid faithfulness: 1.0000
+2026-11-29 17:10:36,437 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:36,854 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:37,321 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:37,621 INFO Scored financebench_id_00222/hybrid answer_relevancy: 0.0000
+2026-11-29 17:10:38,337 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:38,861 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:39,550 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:39,978 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:40,367 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:40,372 INFO Scored financebench_id_00222/hybrid context_precision: 0.0000
+2026-11-29 17:10:41,303 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:43,620 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:43,625 INFO Scored financebench_id_00222/vector faithfulness: 1.0000
+2026-11-29 17:10:44,933 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:45,193 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:45,522 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:45,962 INFO Scored financebench_id_00222/vector answer_relevancy: 0.0000
+2026-11-29 17:10:46,578 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:47,159 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:48,714 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:49,654 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:51,017 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:51,024 INFO Scored financebench_id_00222/vector context_precision: 0.0000
+2026-11-29 17:10:57,502 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:59,154 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:10:59,158 INFO Scored financebench_id_01279/vector faithfulness: 0.0000
+2026-11-29 17:10:59,801 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:00,144 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:00,492 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:00,579 INFO Scored financebench_id_01279/vector answer_relevancy: 0.4884
+2026-11-29 17:11:01,283 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:03,276 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:03,711 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:04,395 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:06,883 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:06,886 INFO Scored financebench_id_01279/vector context_precision: 1.0000
+2026-11-29 17:11:07,370 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:09,034 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:09,037 INFO Scored financebench_id_01279/hybrid faithfulness: 0.0000
+2026-11-29 17:11:09,403 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:12,446 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:12,786 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:12,943 INFO Scored financebench_id_01279/hybrid answer_relevancy: 0.0000
+2026-11-29 17:11:13,363 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:16,891 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:17,554 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:18,068 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:20,525 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:20,531 INFO Scored financebench_id_01279/hybrid context_precision: 1.0000
+2026-11-29 17:11:22,670 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:25,038 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:25,043 INFO Scored financebench_id_01107/hybrid faithfulness: 0.8182
+2026-11-29 17:11:25,438 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:25,948 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:26,487 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:26,653 INFO Scored financebench_id_01107/hybrid answer_relevancy: 0.7724
+2026-11-29 17:11:28,099 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:29,022 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:29,885 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:31,635 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:32,132 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:32,137 INFO Scored financebench_id_01107/hybrid context_precision: 0.3333
+2026-11-29 17:11:34,660 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:38,312 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:38,318 INFO Scored financebench_id_01107/vector faithfulness: 1.0000
+2026-11-29 17:11:38,819 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:39,260 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:42,012 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:42,155 INFO Scored financebench_id_01107/vector answer_relevancy: 0.0000
+2026-11-29 17:11:42,969 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:43,380 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:47,154 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:47,485 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:48,376 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:48,378 INFO Scored financebench_id_01107/vector context_precision: 0.0000
+2026-11-29 17:11:49,254 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:51,363 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:11:51,365 INFO Scored financebench_id_01009/vector faithfulness: 0.0000
+2026-11-29 17:11:51,822 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:02,382 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:02,722 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:03,052 INFO Scored financebench_id_01009/vector answer_relevancy: 0.8637
+2026-11-29 17:12:03,530 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:05,864 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:08,345 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:09,818 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:10,292 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:10,298 INFO Scored financebench_id_01009/vector context_precision: 1.0000
+2026-11-29 17:12:17,734 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:21,046 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:21,051 INFO Scored financebench_id_00684/hybrid faithfulness: 0.3333
+2026-11-29 17:12:21,894 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:22,822 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:25,137 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:25,323 INFO Scored financebench_id_00684/hybrid answer_relevancy: 0.0000
+2026-11-29 17:12:25,818 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:26,980 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:27,600 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:28,619 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:29,264 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:29,270 INFO Scored financebench_id_00684/hybrid context_precision: 0.5833
+2026-11-29 17:12:30,504 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:31,952 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:31,958 INFO Scored financebench_id_00684/vector faithfulness: 0.0000
+2026-11-29 17:12:33,858 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:34,661 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:36,019 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:36,174 INFO Scored financebench_id_00684/vector answer_relevancy: 0.0000
+2026-11-29 17:12:44,502 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:45,064 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:48,953 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:51,160 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:56,682 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:12:56,684 INFO Scored financebench_id_00684/vector context_precision: 0.4167
+2026-11-29 17:12:59,012 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:01,362 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:01,367 INFO Scored financebench_id_00585/vector faithfulness: 0.3333
+2026-11-29 17:13:01,745 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:02,223 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:02,814 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:03,121 INFO Scored financebench_id_00585/vector answer_relevancy: 0.0000
+2026-11-29 17:13:04,092 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:04,787 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:08,546 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:10,098 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:10,704 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:10,710 INFO Scored financebench_id_00585/vector context_precision: 0.3333
+2026-11-29 17:13:11,899 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:14,598 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:14,604 INFO Scored financebench_id_00585/hybrid faithfulness: 0.4444
+2026-11-29 17:13:21,433 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:23,454 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:23,815 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:23,925 INFO Scored financebench_id_00585/hybrid answer_relevancy: 0.8252
+2026-11-29 17:13:25,458 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:26,058 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:27,955 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:28,372 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:28,819 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:28,825 INFO Scored financebench_id_00585/hybrid context_precision: 0.3333
+2026-11-29 17:13:29,413 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:30,430 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:30,436 INFO Scored financebench_id_07507/hybrid faithfulness: 1.0000
+2026-11-29 17:13:31,095 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:33,494 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:33,855 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:34,083 INFO Scored financebench_id_07507/hybrid answer_relevancy: 0.0000
+2026-11-29 17:13:37,537 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:38,132 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:39,461 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:41,231 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:42,291 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:42,293 INFO Scored financebench_id_07507/hybrid context_precision: 0.0000
+2026-11-29 17:13:43,165 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:44,299 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:44,304 INFO Scored financebench_id_07507/vector faithfulness: 1.0000
+2026-11-29 17:13:44,672 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:46,295 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:49,002 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:49,099 INFO Scored financebench_id_07507/vector answer_relevancy: 0.0000
+2026-11-29 17:13:49,519 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:52,095 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:52,485 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:55,562 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:56,173 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:56,178 INFO Scored financebench_id_07507/vector context_precision: 0.0000
+2026-11-29 17:13:56,636 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:57,920 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:57,922 INFO Scored financebench_id_00540/vector faithfulness: 1.0000
+2026-11-29 17:13:58,340 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:58,818 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:59,144 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:13:59,216 INFO Scored financebench_id_00540/vector answer_relevancy: 0.0000
+2026-11-29 17:14:04,720 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:07,442 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:07,903 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:08,497 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:08,861 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:08,866 INFO Scored financebench_id_00540/vector context_precision: 0.0000
+2026-11-29 17:14:09,695 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:11,355 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:11,359 INFO Scored financebench_id_00540/hybrid faithfulness: 1.0000
+2026-11-29 17:14:13,176 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:13,519 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:13,885 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:14,071 INFO Scored financebench_id_00540/hybrid answer_relevancy: 0.0000
+2026-11-29 17:14:14,459 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:15,007 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:15,395 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:16,170 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:17,720 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:17,726 INFO Scored financebench_id_00540/hybrid context_precision: 0.0000
+2026-11-29 17:14:20,100 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:23,631 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:23,636 INFO Scored financebench_id_03473/hybrid faithfulness: 0.8750
+2026-11-29 17:14:24,241 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:24,547 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:31,109 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:31,315 INFO Scored financebench_id_03473/hybrid answer_relevancy: 0.7480
+2026-11-29 17:14:31,711 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:33,440 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:33,853 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:34,257 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:34,775 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:34,778 INFO Scored financebench_id_03473/hybrid context_precision: 0.5000
+2026-11-29 17:14:35,336 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:37,439 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:37,445 INFO Scored financebench_id_03473/vector faithfulness: 1.0000
+2026-11-29 17:14:40,292 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:40,714 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:41,004 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:41,112 INFO Scored financebench_id_03473/vector answer_relevancy: 0.7579
+2026-11-29 17:14:41,733 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:42,187 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:42,865 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:43,588 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:44,139 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:44,141 INFO Scored financebench_id_03473/vector context_precision: 0.2000
+2026-11-29 17:14:44,712 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:46,254 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:46,260 INFO Scored financebench_id_00288/vector faithfulness: 1.0000
+2026-11-29 17:14:49,011 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:57,048 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:57,510 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:57,688 INFO Scored financebench_id_00288/vector answer_relevancy: 0.0000
+2026-11-29 17:14:58,189 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:59,045 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:14:59,556 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:01,504 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:01,921 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:01,925 INFO Scored financebench_id_00288/vector context_precision: 0.0000
+2026-11-29 17:15:02,734 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:03,972 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:03,974 INFO Scored financebench_id_00288/hybrid faithfulness: 0.5000
+2026-11-29 17:15:04,336 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:04,680 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:05,452 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:05,552 INFO Scored financebench_id_00288/hybrid answer_relevancy: 0.8885
+2026-11-29 17:15:07,135 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:07,738 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:08,335 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:09,296 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:09,911 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:09,914 INFO Scored financebench_id_00288/hybrid context_precision: 1.0000
+2026-11-29 17:15:10,317 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:11,128 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:11,129 INFO Scored financebench_id_00283/hybrid faithfulness: 1.0000
+2026-11-29 17:15:12,162 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:12,480 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:15,741 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:15,829 INFO Scored financebench_id_00283/hybrid answer_relevancy: 0.0000
+2026-11-29 17:15:16,324 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:16,918 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:17,270 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:17,701 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:19,024 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:19,027 INFO Scored financebench_id_00283/hybrid context_precision: 0.0000
+2026-11-29 17:15:19,422 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:21,589 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:21,595 INFO Scored financebench_id_00283/vector faithfulness: 1.0000
+2026-11-29 17:15:24,043 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:24,298 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:24,569 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:24,658 INFO Scored financebench_id_00283/vector answer_relevancy: 0.0000
+2026-11-29 17:15:25,044 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:25,424 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:25,874 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:27,439 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:28,584 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:28,588 INFO Scored financebench_id_00283/vector context_precision: 0.0000
+2026-11-29 17:15:29,152 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:30,987 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:30,993 INFO Scored financebench_id_00552/vector faithfulness: 1.0000
+2026-11-29 17:15:31,311 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:31,600 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:31,905 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:32,008 INFO Scored financebench_id_00552/vector answer_relevancy: 0.0000
+2026-11-29 17:15:32,433 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:32,820 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:34,084 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:34,852 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:36,324 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:36,329 INFO Scored financebench_id_00552/vector context_precision: 0.0000
+2026-11-29 17:15:39,536 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:40,504 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:40,509 INFO Scored financebench_id_00552/hybrid faithfulness: 1.0000
+2026-11-29 17:15:41,363 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:42,796 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:43,200 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:43,280 INFO Scored financebench_id_00552/hybrid answer_relevancy: 0.0000
+2026-11-29 17:15:44,315 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:46,562 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:46,989 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:49,462 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:49,901 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:49,906 INFO Scored financebench_id_00552/hybrid context_precision: 0.0000
+2026-11-29 17:15:50,735 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:51,951 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:51,953 INFO Scored financebench_id_00956/hybrid faithfulness: 1.0000
+2026-11-29 17:15:53,985 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:54,447 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:54,913 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:15:55,018 INFO Scored financebench_id_00956/hybrid answer_relevancy: 0.0000
+2026-11-29 17:16:00,359 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:01,073 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:01,599 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:03,008 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:03,591 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:03,597 INFO Scored financebench_id_00956/hybrid context_precision: 0.0000
+2026-11-29 17:16:06,535 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:07,670 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:07,674 INFO Scored financebench_id_00956/vector faithfulness: 1.0000
+2026-11-29 17:16:08,063 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:10,115 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:11,544 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:11,648 INFO Scored financebench_id_00956/vector answer_relevancy: 0.0000
+2026-11-29 17:16:11,993 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:12,339 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:12,882 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:13,302 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:16,973 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:16,979 INFO Scored financebench_id_00956/vector context_precision: 0.0000
+2026-11-29 17:16:17,519 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:21,274 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:21,278 INFO Scored financebench_id_01077/vector faithfulness: 0.5000
+2026-11-29 17:16:24,241 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:24,651 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:24,963 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:25,347 INFO Scored financebench_id_01077/vector answer_relevancy: 0.8216
+2026-11-29 17:16:25,780 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:27,188 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:27,621 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:28,341 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:28,750 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:28,755 INFO Scored financebench_id_01077/vector context_precision: 0.0000
+2026-11-29 17:16:31,000 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:32,159 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:32,164 INFO Scored financebench_id_01077/hybrid faithfulness: 0.0000
+2026-11-29 17:16:32,640 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:33,048 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:33,402 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:33,546 INFO Scored financebench_id_01077/hybrid answer_relevancy: 0.0000
+2026-11-29 17:16:33,872 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:34,811 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:35,705 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:36,088 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:36,450 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:36,456 INFO Scored financebench_id_01077/hybrid context_precision: 0.0000
+2026-11-29 17:16:37,272 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:40,535 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:40,540 INFO Scored financebench_id_04735/hybrid faithfulness: 1.0000
+2026-11-29 17:16:41,534 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:41,959 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:43,028 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:43,112 INFO Scored financebench_id_04735/hybrid answer_relevancy: 0.7675
+2026-11-29 17:16:43,514 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:43,942 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:46,714 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:48,432 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:48,779 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:48,783 INFO Scored financebench_id_04735/hybrid context_precision: 0.0000
+2026-11-29 17:16:49,559 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:51,052 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:51,056 INFO Scored financebench_id_04735/vector faithfulness: 1.0000
+2026-11-29 17:16:52,659 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:53,270 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:53,541 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:53,745 INFO Scored financebench_id_04735/vector answer_relevancy: 0.0000
+2026-11-29 17:16:54,572 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:55,200 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:55,944 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:56,510 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:57,515 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:57,521 INFO Scored financebench_id_04735/vector context_precision: 0.0000
+2026-11-29 17:16:58,019 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:59,027 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:16:59,032 INFO Scored financebench_id_10420/vector faithfulness: 0.3333
+2026-11-29 17:17:01,704 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:02,697 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:03,186 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:03,372 INFO Scored financebench_id_10420/vector answer_relevancy: 0.0000
+2026-11-29 17:17:03,763 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:04,161 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:04,740 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:05,369 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:06,362 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:06,367 INFO Scored financebench_id_10420/vector context_precision: 0.0000
+2026-11-29 17:17:06,963 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:08,336 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:08,341 INFO Scored financebench_id_10420/hybrid faithfulness: 1.0000
+2026-11-29 17:17:09,117 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:09,794 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:10,628 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:10,776 INFO Scored financebench_id_10420/hybrid answer_relevancy: 0.0000
+2026-11-29 17:17:11,211 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:12,316 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:13,030 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:13,483 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:13,816 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:13,823 INFO Scored financebench_id_10420/hybrid context_precision: 0.0000
+2026-11-29 17:17:14,405 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:15,822 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:15,827 INFO Scored financebench_id_00839/hybrid faithfulness: 0.6000
+2026-11-29 17:17:16,192 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:16,531 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:16,888 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:16,952 INFO Scored financebench_id_00839/hybrid answer_relevancy: 0.4913
+2026-11-29 17:17:19,380 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:20,440 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:20,807 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:21,123 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:22,661 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:22,666 INFO Scored financebench_id_00839/hybrid context_precision: 0.3333
+2026-11-29 17:17:23,223 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:25,276 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:25,282 INFO Scored financebench_id_00839/vector faithfulness: 0.3333
+2026-11-29 17:17:25,665 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:25,959 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:26,307 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:26,380 INFO Scored financebench_id_00839/vector answer_relevancy: 0.6545
+2026-11-29 17:17:26,753 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:27,220 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:28,980 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:29,471 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:29,923 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:29,928 INFO Scored financebench_id_00839/vector context_precision: 0.3333
+2026-11-29 17:17:30,496 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:32,647 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:32,653 INFO Scored financebench_id_03471/vector faithfulness: 1.0000
+2026-11-29 17:17:35,883 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:41,183 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:42,385 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:42,479 INFO Scored financebench_id_03471/vector answer_relevancy: 0.0000
+2026-11-29 17:17:42,928 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:43,808 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:44,345 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:44,744 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:45,140 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:45,142 INFO Scored financebench_id_03471/vector context_precision: 0.0000
+2026-11-29 17:17:45,759 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:47,086 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:47,090 INFO Scored financebench_id_03471/hybrid faithfulness: 1.0000
+2026-11-29 17:17:47,390 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:47,714 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:48,068 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:48,278 INFO Scored financebench_id_03471/hybrid answer_relevancy: 0.0000
+2026-11-29 17:17:56,550 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:57,283 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:57,618 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:59,188 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:59,576 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:17:59,582 INFO Scored financebench_id_03471/hybrid context_precision: 0.0000
+2026-11-29 17:18:03,880 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:08,080 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:08,086 INFO Scored financebench_id_00995/hybrid faithfulness: 0.8824
+2026-11-29 17:18:08,506 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:08,899 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:09,306 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:09,538 INFO Scored financebench_id_00995/hybrid answer_relevancy: 0.7681
+2026-11-29 17:18:12,183 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:14,424 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:14,936 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:15,629 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:16,434 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:16,438 INFO Scored financebench_id_00995/hybrid context_precision: 0.9500
+2026-11-29 17:18:18,729 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:22,454 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:22,461 INFO Scored financebench_id_00995/vector faithfulness: 1.0000
+2026-11-29 17:18:25,140 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:27,640 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:29,173 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:29,273 INFO Scored financebench_id_00995/vector answer_relevancy: 0.8322
+2026-11-29 17:18:31,275 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:31,716 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:32,058 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:32,680 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:33,397 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:33,403 INFO Scored financebench_id_00995/vector context_precision: 0.9167
+2026-11-29 17:18:34,237 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:37,673 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:37,678 INFO Scored financebench_id_03856/vector faithfulness: 0.7500
+2026-11-29 17:18:39,872 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:40,570 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:42,097 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:42,198 INFO Scored financebench_id_03856/vector answer_relevancy: 0.0000
+2026-11-29 17:18:43,712 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:44,737 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:45,144 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:46,791 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:48,526 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:48,532 INFO Scored financebench_id_03856/vector context_precision: 0.0000
+2026-11-29 17:18:49,141 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:50,573 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:50,577 INFO Scored financebench_id_03856/hybrid faithfulness: 0.7500
+2026-11-29 17:18:50,880 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:51,187 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:51,522 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:51,980 INFO Scored financebench_id_03856/hybrid answer_relevancy: 0.0000
+2026-11-29 17:18:54,467 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:55,297 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:57,537 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:18:58,218 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:00,512 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:00,518 INFO Scored financebench_id_03856/hybrid context_precision: 0.0000
+2026-11-29 17:19:01,737 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:06,861 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:06,869 INFO Scored financebench_id_01290/hybrid faithfulness: 0.1852
+2026-11-29 17:19:10,649 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:10,911 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:11,461 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:11,552 INFO Scored financebench_id_01290/hybrid answer_relevancy: 0.8925
+2026-11-29 17:19:13,844 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:14,840 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:16,690 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:17,198 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:18,920 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:18,924 INFO Scored financebench_id_01290/hybrid context_precision: 0.0000
+2026-11-29 17:19:19,905 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:25,493 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:25,500 INFO Scored financebench_id_01290/vector faithfulness: 0.2105
+2026-11-29 17:19:25,904 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:26,239 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:29,179 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:29,290 INFO Scored financebench_id_01290/vector answer_relevancy: 0.9126
+2026-11-29 17:19:32,601 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:33,322 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:33,715 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:36,860 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:37,370 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:37,375 INFO Scored financebench_id_01290/vector context_precision: 0.0000
+2026-11-29 17:19:38,239 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:42,211 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:42,217 INFO Scored financebench_id_00070/vector faithfulness: 1.0000
+2026-11-29 17:19:43,528 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:47,548 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:47,949 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:48,145 INFO Scored financebench_id_00070/vector answer_relevancy: 0.0000
+2026-11-29 17:19:50,623 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:50,967 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:51,402 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:55,255 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:56,417 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:19:56,421 INFO Scored financebench_id_00070/vector context_precision: 0.0000
+2026-11-29 17:19:57,247 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:00,391 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:00,396 INFO Scored financebench_id_00070/hybrid faithfulness: 1.0000
+2026-11-29 17:20:00,958 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:01,337 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:02,869 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:02,984 INFO Scored financebench_id_00070/hybrid answer_relevancy: 0.0000
+2026-11-29 17:20:03,714 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:05,648 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:07,787 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:08,230 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:08,603 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:08,607 INFO Scored financebench_id_00070/hybrid context_precision: 0.0000
+2026-11-29 17:20:09,319 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:10,842 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:10,847 INFO Scored financebench_id_02119/hybrid faithfulness: 1.0000
+2026-11-29 17:20:11,771 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:12,259 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:16,317 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:16,419 INFO Scored financebench_id_02119/hybrid answer_relevancy: 0.0000
+2026-11-29 17:20:16,829 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:17,511 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:19,533 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:24,378 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:28,998 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:29,001 INFO Scored financebench_id_02119/hybrid context_precision: 0.0000
+2026-11-29 17:20:31,502 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:34,752 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:34,755 INFO Scored financebench_id_02119/vector faithfulness: 0.0000
+2026-11-29 17:20:35,432 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:35,869 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:38,941 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:39,148 INFO Scored financebench_id_02119/vector answer_relevancy: 0.0000
+2026-11-29 17:20:39,526 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:39,940 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:40,346 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:41,924 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:42,462 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:42,467 INFO Scored financebench_id_02119/vector context_precision: 0.0000
+2026-11-29 17:20:43,020 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:44,340 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:44,342 INFO Scored financebench_id_03029/vector faithfulness: 1.0000
+2026-11-29 17:20:46,087 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:48,018 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:48,394 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:48,499 INFO Scored financebench_id_03029/vector answer_relevancy: 0.0000
+2026-11-29 17:20:50,095 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:50,483 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:50,997 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:51,520 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:52,440 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:52,445 INFO Scored financebench_id_03029/vector context_precision: 0.0000
+2026-11-29 17:20:54,129 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:54,913 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:54,917 INFO Scored financebench_id_03029/hybrid faithfulness: 1.0000
+2026-11-29 17:20:55,233 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:56,114 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:56,467 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:56,531 INFO Scored financebench_id_03029/hybrid answer_relevancy: 0.0000
+2026-11-29 17:20:56,883 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:57,241 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:57,652 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:57,998 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:58,336 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:20:58,340 INFO Scored financebench_id_03029/hybrid context_precision: 0.0000
+2026-11-29 17:21:01,851 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:03,898 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:03,903 INFO Scored financebench_id_00517/hybrid faithfulness: 1.0000
+2026-11-29 17:21:04,186 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:04,614 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:04,932 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:05,036 INFO Scored financebench_id_00517/hybrid answer_relevancy: 0.7399
+2026-11-29 17:21:05,538 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:06,054 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:07,243 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:12,602 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:14,855 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:14,856 INFO Scored financebench_id_00517/hybrid context_precision: 0.7000
+2026-11-29 17:21:16,082 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:21,723 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:21,729 INFO Scored financebench_id_00517/vector faithfulness: 1.0000
+2026-11-29 17:21:22,184 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:23,635 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:24,075 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:24,284 INFO Scored financebench_id_00517/vector answer_relevancy: 0.8475
+2026-11-29 17:21:27,657 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:28,681 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:29,434 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:31,989 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:32,571 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:32,576 INFO Scored financebench_id_00517/vector context_precision: 0.7556
+2026-11-29 17:21:35,130 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:38,543 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:38,548 INFO Scored financebench_id_01928/vector faithfulness: 0.8000
+2026-11-29 17:21:39,020 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:40,614 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:41,171 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:41,258 INFO Scored financebench_id_01928/vector answer_relevancy: 0.0000
+2026-11-29 17:21:44,141 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:44,589 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:47,827 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:49,900 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:50,392 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:50,397 INFO Scored financebench_id_01928/vector context_precision: 0.0000
+2026-11-29 17:21:51,211 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:52,321 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:52,324 INFO Scored financebench_id_01928/hybrid faithfulness: 0.6667
+2026-11-29 17:21:52,956 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:55,076 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:57,150 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:57,250 INFO Scored financebench_id_01928/hybrid answer_relevancy: 0.8659
+2026-11-29 17:21:57,778 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:21:58,335 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:02,929 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:03,435 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:08,029 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:08,035 INFO Scored financebench_id_01928/hybrid context_precision: 0.0000
+2026-11-29 17:22:08,719 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:11,844 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:11,849 INFO Scored financebench_id_00941/hybrid faithfulness: 1.0000
+2026-11-29 17:22:12,213 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:16,995 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:17,425 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:17,517 INFO Scored financebench_id_00941/hybrid answer_relevancy: 0.8897
+2026-11-29 17:22:17,937 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:18,447 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:18,860 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:19,264 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:20,274 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:20,279 INFO Scored financebench_id_00941/hybrid context_precision: 0.3333
+2026-11-29 17:22:22,445 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:23,463 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:23,469 INFO Scored financebench_id_00941/vector faithfulness: 0.0000
+2026-11-29 17:22:24,079 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:24,412 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:24,793 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:24,852 INFO Scored financebench_id_00941/vector answer_relevancy: 0.0000
+2026-11-29 17:22:25,316 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:27,665 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:28,099 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:29,852 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:30,735 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:30,739 INFO Scored financebench_id_00941/vector context_precision: 0.0000
+2026-11-29 17:22:31,990 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:35,957 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:35,963 INFO Scored financebench_id_00735/vector faithfulness: 1.0000
+2026-11-29 17:22:36,366 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:36,800 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:37,153 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:37,218 INFO Scored financebench_id_00735/vector answer_relevancy: 0.8462
+2026-11-29 17:22:41,383 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:42,930 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:43,544 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:44,250 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:46,107 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:46,112 INFO Scored financebench_id_00735/vector context_precision: 0.0000
+2026-11-29 17:22:47,032 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:49,279 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:49,281 INFO Scored financebench_id_00735/hybrid faithfulness: 1.0000
+2026-11-29 17:22:51,829 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:52,229 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:52,535 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:52,635 INFO Scored financebench_id_00735/hybrid answer_relevancy: 0.0000
+2026-11-29 17:22:53,378 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:53,776 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:55,549 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:57,771 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:58,253 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:22:58,259 INFO Scored financebench_id_00735/hybrid context_precision: 0.0000
+2026-11-29 17:22:59,004 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:02,808 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:02,814 INFO Scored financebench_id_09724/hybrid faithfulness: 0.8000
+2026-11-29 17:23:05,468 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:05,959 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:07,607 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:07,715 INFO Scored financebench_id_09724/hybrid answer_relevancy: 0.7357
+2026-11-29 17:23:08,378 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:10,591 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:14,468 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:14,900 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:19,950 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:19,953 INFO Scored financebench_id_09724/hybrid context_precision: 0.3333
+2026-11-29 17:23:23,901 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:27,411 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:27,416 INFO Scored financebench_id_09724/vector faithfulness: 1.0000
+2026-11-29 17:23:28,007 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:28,380 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:30,602 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:30,713 INFO Scored financebench_id_09724/vector answer_relevancy: 0.7225
+2026-11-29 17:23:31,113 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:31,977 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:34,104 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:35,040 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:35,966 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:35,971 INFO Scored financebench_id_09724/vector context_precision: 0.5000
+2026-11-29 17:23:38,275 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:40,404 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:40,409 INFO Scored financebench_id_00499/vector faithfulness: 0.8333
+2026-11-29 17:23:40,721 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:41,010 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:42,521 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:42,623 INFO Scored financebench_id_00499/vector answer_relevancy: 0.8721
+2026-11-29 17:23:43,029 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:43,508 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:43,939 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:44,493 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:46,184 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:46,190 INFO Scored financebench_id_00499/vector context_precision: 0.0000
+2026-11-29 17:23:49,314 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:51,244 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:51,248 INFO Scored financebench_id_00499/hybrid faithfulness: 1.0000
+2026-11-29 17:23:51,578 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:51,981 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:52,608 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:52,920 INFO Scored financebench_id_00499/hybrid answer_relevancy: 0.7884
+2026-11-29 17:23:53,346 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:53,885 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:54,504 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:57,569 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:58,023 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:58,029 INFO Scored financebench_id_00499/hybrid context_precision: 0.0000
+2026-11-29 17:23:58,971 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:59,938 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:23:59,944 INFO Scored financebench_id_00591/hybrid faithfulness: 0.0000
+2026-11-29 17:24:00,745 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:01,039 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:01,488 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:01,601 INFO Scored financebench_id_00591/hybrid answer_relevancy: 0.0000
+2026-11-29 17:24:02,177 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:07,110 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:08,005 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:10,643 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:11,253 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:11,259 INFO Scored financebench_id_00591/hybrid context_precision: 0.2000
+2026-11-29 17:24:12,836 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:17,559 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:17,566 INFO Scored financebench_id_00591/vector faithfulness: 0.9231
+2026-11-29 17:24:19,530 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:21,214 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:32,999 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:33,097 INFO Scored financebench_id_00591/vector answer_relevancy: 0.7582
+2026-11-29 17:24:33,843 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:36,564 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:42,327 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:42,846 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:43,347 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:43,352 INFO Scored financebench_id_00591/vector context_precision: 1.0000
+2026-11-29 17:24:43,856 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:46,603 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:46,607 INFO Scored financebench_id_04660/vector faithfulness: 0.5000
+2026-11-29 17:24:47,131 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:47,542 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:55,708 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:24:55,942 INFO Scored financebench_id_04660/vector answer_relevancy: 0.0000
+2026-11-29 17:24:56,605 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:00,139 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:02,516 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:05,256 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:06,089 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:06,094 INFO Scored financebench_id_04660/vector context_precision: 0.3333
+2026-11-29 17:25:29,029 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:32,598 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:32,603 INFO Scored financebench_id_04660/hybrid faithfulness: 0.5000
+2026-11-29 17:25:33,839 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:35,506 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:41,167 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:41,226 INFO Scored financebench_id_04660/hybrid answer_relevancy: 0.0000
+2026-11-29 17:25:41,724 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:43,945 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:44,805 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:45,166 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:45,808 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:45,812 INFO Scored financebench_id_04660/hybrid context_precision: 0.0000
+2026-11-29 17:25:48,164 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:51,643 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:51,648 INFO Scored financebench_id_04302/hybrid faithfulness: 1.0000
+2026-11-29 17:25:53,203 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:54,532 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:56,369 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:25:56,463 INFO Scored financebench_id_04302/hybrid answer_relevancy: 0.7310
+2026-11-29 17:25:59,413 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:00,860 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:02,706 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:07,925 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:08,452 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:08,458 INFO Scored financebench_id_04302/hybrid context_precision: 1.0000
+2026-11-29 17:26:09,873 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:12,178 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:12,184 INFO Scored financebench_id_04302/vector faithfulness: 1.0000
+2026-11-29 17:26:21,958 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:23,899 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:27,414 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:27,513 INFO Scored financebench_id_04302/vector answer_relevancy: 0.7310
+2026-11-29 17:26:29,117 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:30,155 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:34,796 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:35,271 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:36,433 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:36,438 INFO Scored financebench_id_04302/vector context_precision: 0.2000
+2026-11-29 17:26:37,215 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:44,316 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:44,321 INFO Scored financebench_id_00407/vector faithfulness: 1.0000
+2026-11-29 17:26:46,362 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:26:53,503 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:01,788 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:01,877 INFO Scored financebench_id_00407/vector answer_relevancy: 0.6038
+2026-11-29 17:27:02,449 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:05,211 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:06,501 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:07,003 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:09,802 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:09,806 INFO Scored financebench_id_00407/vector context_precision: 0.2500
+2026-11-29 17:27:10,698 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:11,849 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:11,855 INFO Scored financebench_id_00407/hybrid faithfulness: 0.0000
+2026-11-29 17:27:13,877 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:14,406 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:16,088 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:16,186 INFO Scored financebench_id_00407/hybrid answer_relevancy: 0.0000
+2026-11-29 17:27:16,746 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:17,253 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:18,173 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:18,634 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:21,383 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:21,389 INFO Scored financebench_id_00407/hybrid context_precision: 0.0000
+2026-11-29 17:27:28,051 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:32,098 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:32,104 INFO Scored financebench_id_00382/hybrid faithfulness: 1.0000
+2026-11-29 17:27:32,516 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:33,020 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:33,737 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:33,838 INFO Scored financebench_id_00382/hybrid answer_relevancy: 0.9074
+2026-11-29 17:27:36,000 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:36,497 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:37,227 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:37,940 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:39,123 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:39,128 INFO Scored financebench_id_00382/hybrid context_precision: 0.3333
+2026-11-29 17:27:39,566 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:44,329 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:44,335 INFO Scored financebench_id_00382/vector faithfulness: 1.0000
+2026-11-29 17:27:46,208 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:46,897 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:49,735 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:49,873 INFO Scored financebench_id_00382/vector answer_relevancy: 0.0000
+2026-11-29 17:27:50,457 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:27:54,572 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:02,106 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:04,959 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:05,678 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:05,683 INFO Scored financebench_id_00382/vector context_precision: 0.3333
+2026-11-29 17:28:15,725 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:18,400 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:18,409 INFO Scored financebench_id_00807/vector faithfulness: 1.0000
+2026-11-29 17:28:19,335 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:24,620 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:24,908 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:25,127 INFO Scored financebench_id_00807/vector answer_relevancy: 0.0000
+2026-11-29 17:28:25,602 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:26,294 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:27,106 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:35,693 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:37,869 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:37,875 INFO Scored financebench_id_00807/vector context_precision: 0.0000
+2026-11-29 17:28:44,833 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:48,169 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:48,176 INFO Scored financebench_id_00807/hybrid faithfulness: 0.7500
+2026-11-29 17:28:56,971 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:28:57,312 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:02,777 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:03,008 INFO Scored financebench_id_00807/hybrid answer_relevancy: 0.0000
+2026-11-29 17:29:10,331 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:10,815 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:13,824 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:14,601 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:15,024 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:15,026 INFO Scored financebench_id_00807/hybrid context_precision: 0.0000
+2026-11-29 17:29:16,420 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:17,878 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:17,882 INFO Scored financebench_id_00394/hybrid faithfulness: 1.0000
+2026-11-29 17:29:19,229 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:20,028 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:22,931 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:23,064 INFO Scored financebench_id_00394/hybrid answer_relevancy: 0.0000
+2026-11-29 17:29:27,408 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:30,389 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:34,356 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:34,784 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:35,372 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:35,382 INFO Scored financebench_id_00394/hybrid context_precision: 0.0000
+2026-11-29 17:29:36,122 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:37,317 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:37,321 INFO Scored financebench_id_00394/vector faithfulness: 1.0000
+2026-11-29 17:29:40,513 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:41,125 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:41,756 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:41,976 INFO Scored financebench_id_00394/vector answer_relevancy: 0.0000
+2026-11-29 17:29:42,359 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:44,681 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:45,219 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:49,843 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:52,581 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:52,586 INFO Scored financebench_id_00394/vector context_precision: 0.0000
+2026-11-29 17:29:54,863 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:56,222 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:56,224 INFO Scored financebench_id_00757/vector faithfulness: 1.0000
+2026-11-29 17:29:56,856 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:57,237 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:58,056 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:58,220 INFO Scored financebench_id_00757/vector answer_relevancy: 0.0000
+2026-11-29 17:29:58,868 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:29:59,235 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:01,195 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:01,910 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:02,378 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:02,381 INFO Scored financebench_id_00757/vector context_precision: 0.0000
+2026-11-29 17:30:05,546 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:06,534 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:06,539 INFO Scored financebench_id_00757/hybrid faithfulness: 0.5000
+2026-11-29 17:30:09,502 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:11,914 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:12,186 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:12,285 INFO Scored financebench_id_00757/hybrid answer_relevancy: 0.0000
+2026-11-29 17:30:12,644 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:14,813 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:17,164 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:18,031 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:18,650 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:18,655 INFO Scored financebench_id_00757/hybrid context_precision: 0.0000
+2026-11-29 17:30:19,208 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:20,036 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:20,038 INFO Scored financebench_id_07661/hybrid faithfulness: 0.0000
+2026-11-29 17:30:20,566 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:23,044 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:23,623 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:23,719 INFO Scored financebench_id_07661/hybrid answer_relevancy: 0.0000
+2026-11-29 17:30:24,149 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:26,589 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:27,919 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:28,655 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:34,476 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:34,480 INFO Scored financebench_id_07661/hybrid context_precision: 0.0000
+2026-11-29 17:30:40,108 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:40,736 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:40,741 INFO Scored financebench_id_07661/vector faithfulness: 0.0000
+2026-11-29 17:30:46,662 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:54,753 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:56,516 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:56,623 INFO Scored financebench_id_07661/vector answer_relevancy: 0.0000
+2026-11-29 17:30:57,121 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:30:58,845 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:00,587 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:01,003 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:01,483 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:01,488 INFO Scored financebench_id_07661/vector context_precision: 0.0000
+2026-11-29 17:31:01,896 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:03,039 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:03,043 INFO Scored financebench_id_00746/vector faithfulness: 0.0000
+2026-11-29 17:31:03,531 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:05,014 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:07,907 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:07,997 INFO Scored financebench_id_00746/vector answer_relevancy: 0.0000
+2026-11-29 17:31:09,645 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:11,441 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:15,444 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:16,050 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:19,561 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:19,567 INFO Scored financebench_id_00746/vector context_precision: 0.0000
+2026-11-29 17:31:20,044 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:21,798 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:21,803 INFO Scored financebench_id_00746/hybrid faithfulness: 0.0000
+2026-11-29 17:31:22,917 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:25,323 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:25,645 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:25,732 INFO Scored financebench_id_00746/hybrid answer_relevancy: 0.0000
+2026-11-29 17:31:26,518 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:29,669 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:30,240 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:31,413 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:33,740 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:33,745 INFO Scored financebench_id_00746/hybrid context_precision: 1.0000
+2026-11-29 17:31:35,708 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:36,875 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:36,879 INFO Scored financebench_id_01476/hybrid faithfulness: 1.0000
+2026-11-29 17:31:39,299 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:39,704 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:40,301 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:40,394 INFO Scored financebench_id_01476/hybrid answer_relevancy: 0.8683
+2026-11-29 17:31:42,089 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:44,131 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:44,618 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:44,970 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:45,439 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:45,441 INFO Scored financebench_id_01476/hybrid context_precision: 1.0000
+2026-11-29 17:31:47,692 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:48,645 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:48,651 INFO Scored financebench_id_01476/vector faithfulness: 1.0000
+2026-11-29 17:31:49,329 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:51,999 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:52,527 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:52,684 INFO Scored financebench_id_01476/vector answer_relevancy: 0.8193
+2026-11-29 17:31:56,181 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:56,596 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:57,521 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:57,948 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:58,551 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:31:58,554 INFO Scored financebench_id_01476/vector context_precision: 1.0000
+2026-11-29 17:31:59,068 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:00,358 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:00,362 INFO Scored financebench_id_00669/vector faithfulness: 1.0000
+2026-11-29 17:32:00,799 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:05,775 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:06,270 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:06,360 INFO Scored financebench_id_00669/vector answer_relevancy: 0.0000
+2026-11-29 17:32:09,502 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:11,960 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:14,814 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:17,470 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:18,953 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:18,958 INFO Scored financebench_id_00669/vector context_precision: 0.0000
+2026-11-29 17:32:22,211 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:23,323 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:23,326 INFO Scored financebench_id_00669/hybrid faithfulness: 1.0000
+2026-11-29 17:32:23,692 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:24,545 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:25,476 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:25,594 INFO Scored financebench_id_00669/hybrid answer_relevancy: 0.0000
+2026-11-29 17:32:26,525 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:27,956 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:29,603 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:30,412 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:31,111 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:31,116 INFO Scored financebench_id_00669/hybrid context_precision: 0.0000
+2026-11-29 17:32:31,963 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:35,700 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:35,706 INFO Scored financebench_id_04481/hybrid faithfulness: 0.0000
+2026-11-29 17:32:36,017 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:36,345 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:36,629 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:36,716 INFO Scored financebench_id_04481/hybrid answer_relevancy: 0.0000
+2026-11-29 17:32:37,149 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:37,663 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:38,380 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:38,799 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:39,222 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:39,227 INFO Scored financebench_id_04481/hybrid context_precision: 0.0000
+2026-11-29 17:32:39,918 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:44,226 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:44,232 INFO Scored financebench_id_04481/vector faithfulness: 1.0000
+2026-11-29 17:32:45,153 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:48,428 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:50,257 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:50,350 INFO Scored financebench_id_04481/vector answer_relevancy: 0.0000
+2026-11-29 17:32:53,439 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:55,796 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:56,394 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:58,456 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:59,356 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:32:59,362 INFO Scored financebench_id_04481/vector context_precision: 0.0000
+2026-11-29 17:33:00,181 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:01,024 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:01,030 INFO Scored financebench_id_00216/vector faithfulness: 1.0000
+2026-11-29 17:33:03,673 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:04,288 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:04,704 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:04,801 INFO Scored financebench_id_00216/vector answer_relevancy: 0.0000
+2026-11-29 17:33:06,258 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:08,059 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:08,842 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:09,201 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:09,744 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:09,749 INFO Scored financebench_id_00216/vector context_precision: 0.0000
+2026-11-29 17:33:10,730 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:11,770 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:11,774 INFO Scored financebench_id_00216/hybrid faithfulness: 1.0000
+2026-11-29 17:33:13,202 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:15,470 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:15,745 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:15,829 INFO Scored financebench_id_00216/hybrid answer_relevancy: 0.0000
+2026-11-29 17:33:16,289 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:22,938 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:26,369 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:26,789 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:27,154 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:27,159 INFO Scored financebench_id_00216/hybrid context_precision: 0.0000
+2026-11-29 17:33:27,566 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:31,286 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:31,291 INFO Scored financebench_id_01964/hybrid faithfulness: 1.0000
+2026-11-29 17:33:34,643 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:41,298 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:41,566 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:41,687 INFO Scored financebench_id_01964/hybrid answer_relevancy: 0.9756
+2026-11-29 17:33:42,837 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:44,549 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:45,427 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:47,186 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:47,534 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:47,544 INFO Scored financebench_id_01964/hybrid context_precision: 0.0000
+2026-11-29 17:33:48,217 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:50,366 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:33:50,370 INFO Scored financebench_id_01964/vector faithfulness: 1.0000
+2026-11-29 17:33:51,356 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:01,324 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:01,866 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:01,959 INFO Scored financebench_id_01964/vector answer_relevancy: 0.9544
+2026-11-29 17:34:02,465 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:03,112 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:03,999 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:04,896 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:06,699 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:06,705 INFO Scored financebench_id_01964/vector context_precision: 0.2000
+2026-11-29 17:34:08,975 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:14,408 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:14,415 INFO Scored financebench_id_01028/vector faithfulness: 0.6538
+2026-11-29 17:34:14,887 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:16,601 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:16,951 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:17,195 INFO Scored financebench_id_01028/vector answer_relevancy: 0.9241
+2026-11-29 17:34:19,287 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:19,688 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:20,206 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:20,908 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:21,445 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:21,451 INFO Scored financebench_id_01028/vector context_precision: 1.0000
+2026-11-29 17:34:22,173 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:27,440 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:27,446 INFO Scored financebench_id_01028/hybrid faithfulness: 1.0000
+2026-11-29 17:34:28,416 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:29,079 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:31,908 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:32,002 INFO Scored financebench_id_01028/hybrid answer_relevancy: 0.9414
+2026-11-29 17:34:33,799 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:34,592 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:35,338 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:35,925 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:40,507 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:40,513 INFO Scored financebench_id_01028/hybrid context_precision: 1.0000
+2026-11-29 17:34:41,162 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:42,679 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:42,685 INFO Scored financebench_id_01254/hybrid faithfulness: 1.0000
+2026-11-29 17:34:45,463 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:49,352 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:50,058 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:50,146 INFO Scored financebench_id_01254/hybrid answer_relevancy: 0.9118
+2026-11-29 17:34:50,967 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:51,505 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:55,804 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:56,217 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:57,646 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:34:57,650 INFO Scored financebench_id_01254/hybrid context_precision: 1.0000
+2026-11-29 17:35:01,508 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:05,633 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:05,638 INFO Scored financebench_id_01254/vector faithfulness: 1.0000
+2026-11-29 17:35:06,656 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:08,294 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:08,808 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:08,934 INFO Scored financebench_id_01254/vector answer_relevancy: 0.0000
+2026-11-29 17:35:09,523 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:10,104 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:10,512 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:10,931 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:11,312 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:11,315 INFO Scored financebench_id_01254/vector context_precision: 0.5000
+2026-11-29 17:35:17,237 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:18,287 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:18,292 INFO Scored financebench_id_00460/vector faithfulness: 0.0000
+2026-11-29 17:35:18,845 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:20,457 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:21,315 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:21,638 INFO Scored financebench_id_00460/vector answer_relevancy: 0.6753
+2026-11-29 17:35:22,971 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:23,731 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:24,215 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:24,914 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:25,491 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:25,493 INFO Scored financebench_id_00460/vector context_precision: 0.0000
+2026-11-29 17:35:26,147 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:29,508 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:29,513 INFO Scored financebench_id_00460/hybrid faithfulness: 1.0000
+2026-11-29 17:35:29,853 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:30,401 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:32,286 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:32,653 INFO Scored financebench_id_00460/hybrid answer_relevancy: 0.8648
+2026-11-29 17:35:33,508 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:34,190 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:35,097 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:36,667 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:37,033 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:37,037 INFO Scored financebench_id_00460/hybrid context_precision: 0.2500
+2026-11-29 17:35:37,965 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:40,778 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:40,785 INFO Scored financebench_id_03849/hybrid faithfulness: 0.6667
+2026-11-29 17:35:42,542 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:42,993 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:43,927 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:44,062 INFO Scored financebench_id_03849/hybrid answer_relevancy: 0.0000
+2026-11-29 17:35:44,543 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:45,970 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:46,344 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:46,808 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:47,558 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:47,564 INFO Scored financebench_id_03849/hybrid context_precision: 0.0000
+2026-11-29 17:35:48,024 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:48,731 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:48,734 INFO Scored financebench_id_03849/vector faithfulness: 1.0000
+2026-11-29 17:35:51,713 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:53,093 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:55,487 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:55,592 INFO Scored financebench_id_03849/vector answer_relevancy: 0.0000
+2026-11-29 17:35:57,353 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:57,757 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:35:58,172 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:36:00,425 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:36:01,441 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:36:01,446 INFO Scored financebench_id_03849/vector context_precision: 0.0000
+2026-11-29 17:36:15,713 INFO PDF ready: 3M_2018_10K
+2026-11-29 17:36:15,713 INFO PDF ready: 3M_2022_10K
+2026-11-29 17:36:15,714 INFO PDF ready: ADOBE_2015_10K
+2026-11-29 17:36:15,714 INFO PDF ready: ADOBE_2022_10K
+2026-11-29 17:36:15,716 INFO PDF ready: 3M_2023Q2_10Q
+2026-11-29 17:36:15,716 INFO PDF ready: AMCOR_2023Q4_EARNINGS
+2026-11-29 17:36:15,716 INFO PDF ready: ADOBE_2016_10K
+2026-11-29 17:36:15,716 INFO PDF ready: ADOBE_2017_10K
+2026-11-29 17:36:15,717 INFO PDF ready: AES_2022_10K
+2026-11-29 17:36:15,717 INFO PDF ready: AMCOR_2023_10K
+2026-11-29 17:36:15,717 INFO PDF ready: BESTBUY_2023_10K
+2026-11-29 17:36:15,718 INFO PDF ready: AMERICANEXPRESS_2022_10K
+2026-11-29 17:36:15,718 INFO PDF ready: BESTBUY_2024Q2_10Q
+2026-11-29 17:36:15,718 INFO PDF ready: BLOCK_2016_10K
+2026-11-29 17:36:15,718 INFO PDF ready: BLOCK_2020_10K
+2026-11-29 17:36:15,718 INFO PDF ready: AMERICANWATERWORKS_2022_10K
+2026-11-29 17:36:15,719 INFO PDF ready: BOEING_2022_10K
+2026-11-29 17:36:15,719 INFO PDF ready: AMD_2022_10K
+2026-11-29 17:36:15,719 INFO PDF ready: COCACOLA_2017_10K
+2026-11-29 17:36:15,719 INFO PDF ready: FOOTLOCKER_2022_8K_dated_2022-08-19
+2026-11-29 17:36:15,720 INFO PDF ready: CVSHEALTH_2022_10K
+2026-11-29 17:36:15,721 INFO PDF ready: JOHNSON_JOHNSON_2022_10K
+2026-11-29 17:36:15,721 INFO PDF ready: GENERALMILLS_2020_10K
+2026-11-29 17:36:15,721 INFO PDF ready: JPMORGAN_2021Q1_10Q
+2026-11-29 17:36:15,721 INFO PDF ready: MGMRESORTS_2020_10K
+2026-11-29 17:36:15,722 INFO PDF ready: MGMRESORTS_2022Q4_EARNINGS
+2026-11-29 17:36:15,722 INFO PDF ready: JPMORGAN_2022Q2_10Q
+2026-11-29 17:36:15,722 INFO PDF ready: MGMRESORTS_2023Q2_10Q
+2026-11-29 17:36:15,722 INFO PDF ready: MGMRESORTS_2022_10K
+2026-11-29 17:36:15,723 INFO PDF ready: MICROSOFT_2023_10K
+2026-11-29 17:36:15,723 INFO PDF ready: NIKE_2018_10K
+2026-11-29 17:36:15,723 INFO PDF ready: COCACOLA_2021_10K
+2026-11-29 17:36:15,723 INFO PDF ready: PEPSICO_2023Q1_EARNINGS
+2026-11-29 17:36:15,724 INFO PDF ready: Pfizer_2023Q2_10Q
+2026-11-29 17:36:15,724 INFO PDF ready: ULTABEAUTY_2023Q4_EARNINGS
+2026-11-29 17:36:15,724 INFO PDF ready: PEPSICO_2022_10K
+2026-11-29 17:36:15,725 INFO PDF ready: VERIZON_2022_10K
+2026-11-29 17:36:15,726 INFO PDF ready: ULTABEAUTY_2023_10K
+2026-11-29 17:36:19,076 WARNING /Users/snitik/Developer/DocMind-RAG-Intelligence-Platform/backend/venv/lib/python3.12/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+
+2026-11-29 17:36:19,097 INFO Use pytorch device_name: mps
+2026-11-29 17:36:19,097 INFO Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-11-29 17:36:19,385 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-11-29 17:36:19,386 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-29 17:36:19,806 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-29 17:36:20,043 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-29 17:36:20,311 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-29 17:36:20,520 INFO Use pytorch device_name: mps
+2026-11-29 17:36:20,520 INFO Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-11-29 17:36:20,733 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-11-29 17:36:20,978 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-29 17:36:21,205 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-29 17:36:21,457 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-29 17:36:22,835 WARNING /Users/snitik/Developer/DocMind-RAG-Intelligence-Platform/eval/run.py:317: DeprecationWarning: Importing Faithfulness from 'ragas.metrics' is deprecated and will be removed in v1.0. Please use 'ragas.metrics.collections' instead. Example: from ragas.metrics.collections import Faithfulness
+  from ragas.metrics import Faithfulness, ResponseRelevancy, LLMContextPrecisionWithReference
+
+2026-11-29 17:36:22,835 WARNING /Users/snitik/Developer/DocMind-RAG-Intelligence-Platform/eval/run.py:317: DeprecationWarning: Importing ResponseRelevancy from 'ragas.metrics' is deprecated and will be removed in v1.0. Please use 'ragas.metrics.collections' instead. Example: from ragas.metrics.collections import AnswerRelevancy
+  from ragas.metrics import Faithfulness, ResponseRelevancy, LLMContextPrecisionWithReference
+
+2026-11-29 17:36:22,835 WARNING /Users/snitik/Developer/DocMind-RAG-Intelligence-Platform/eval/run.py:317: DeprecationWarning: Importing LLMContextPrecisionWithReference from 'ragas.metrics' is deprecated and will be removed in v1.0. Please use 'ragas.metrics.collections' instead. Example: from ragas.metrics.collections import ContextPrecisionWithReference
+  from ragas.metrics import Faithfulness, ResponseRelevancy, LLMContextPrecisionWithReference
+
+2026-11-29 17:36:22,835 WARNING /Users/snitik/Developer/DocMind-RAG-Intelligence-Platform/eval/run.py:320: DeprecationWarning: LangchainEmbeddingsWrapper is deprecated and will be removed in a future version. Use the modern embedding providers instead: embedding_factory('openai', model='text-embedding-3-small', client=openai_client) or from ragas.embeddings import OpenAIEmbeddings, GoogleEmbeddings, HuggingFaceEmbeddings
+  embeddings = LangchainEmbeddingsWrapper(retriever.embeddings_model)
+

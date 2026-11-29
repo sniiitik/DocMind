@@ -1,0 +1,7 @@
+.venv/
+data/
+results/index/
+results/runtime/
+__pycache__/
+!results/*.log
+!results/**/*.log
